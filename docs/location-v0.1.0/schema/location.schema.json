@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RUBEZH location dataset",
+  "type": "object",
+  "required": ["version", "surveyDate", "bbox", "origin", "units", "buildings", "roads", "terrain", "reservoir", "pois"],
+  "properties": {
+    "version": { "type": "string" },
+    "surveyDate": { "type": "string", "format": "date" },
+    "units": { "const": "metres" },
+    "bbox": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "type": "number" } },
+    "origin": { "$ref": "#/$defs/point" },
+    "buildings": { "type": "array", "items": { "type": "object", "required": ["id", "polygon", "height", "height_status", "footprint_status"], "properties": { "id": { "type": "string" }, "height": { "type": "number", "exclusiveMinimum": 0 }, "height_status": { "type": "string" }, "polygon": { "type": "array", "minItems": 3, "items": { "$ref": "#/$defs/point" } } } } },
+    "roads": { "type": "array", "items": { "type": "object", "required": ["id", "points", "width_status"], "properties": { "points": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/point" } } } } },
+    "terrain": { "type": "object", "required": ["width", "height", "samples", "stepX", "stepZ", "origin", "verticalOffset"], "properties": { "width": { "type": "integer", "minimum": 2 }, "height": { "type": "integer", "minimum": 2 }, "samples": { "type": "array", "items": { "type": "integer" } }, "stepX": { "type": "number", "exclusiveMinimum": 0 }, "stepZ": { "type": "number", "exclusiveMinimum": 0 } } },
+    "reservoir": { "type": "object" },
+    "pois": { "type": "array" }
+  },
+  "$defs": { "point": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "number" } } }
+}

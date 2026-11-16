@@ -1,0 +1,116 @@
+[
+  {
+    "id": "S01",
+    "url": "https://volgacliff.ru/",
+    "title": "Официальный сайт санатория",
+    "role": "Описание территории и состава комплекса",
+    "accessed": "2026-10-27"
+  },
+  {
+    "id": "S02",
+    "url": "https://www.putevka.com/srednyaya-polosa-rossii/samarskaya-oblast/volzhskiy-utes/scheme",
+    "image_url": "https://images.putevka.com/territory/img_territory_2803_190503090657.jpg",
+    "title": "Опубликованная схема территории",
+    "role": "Сопоставление объектов; этажность спорная",
+    "accessed": "2026-10-27"
+  },
+  {
+    "id": "S03",
+    "url": "https://volgacliff.ru/img/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%BE%D0%B5.jpg",
+    "title": "Официальное аэрофото",
+    "role": "Силуэты и фасад главного корпуса",
+    "capture_date": "unknown",
+    "accessed": "2026-10-27"
+  },
+  {
+    "id": "S04",
+    "url": "https://www.volgacliff.ru/video/video.mp4",
+    "title": "Видео с официального сайта",
+    "role": "Берег, бассейн, парк, конный двор, вид на водохранилище",
+    "capture_date": "unknown",
+    "accessed": "2026-10-27"
+  },
+  {
+    "id": "S05",
+    "url": "https://www.openstreetmap.org/api/0.6/map?bbox=49.065,53.36,49.13,53.40",
+    "title": "OSM XML extract",
+    "license": "ODbL-1.0",
+    "snapshot": "snapshots/osm.xml.gz",
+    "accessed": "2026-10-27"
+  },
+  {
+    "id": "S06",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N53/N53E049.hgt.gz",
+    "catalog": "https://registry.opendata.aws/terrain-tiles/",
+    "attribution": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+    "title": "Mapzen / Tilezen Skadi N53E049",
+    "snapshot": "snapshots/N53E049.hgt.gz",
+    "accessed": "2026-10-27",
+    "limitation": "Regional elevation mosaic, not a precision survey"
+  },
+  {
+    "id": "S07",
+    "url": "https://www.google.com/maps/@53.3817667,49.1066918,3a,90y,90t/data=!3m7!1e1!3m5!1sCIHM0ogKEICAgIDq856lTQ!2e10!6shttps:%2F%2Flh3.googleusercontent.com%2Fgpms-cs-s%2FAM4Q-U8e0SYIQxf3ge-Q-b8QAxLaq0mmwiuuEjqEO6oqc05EJP3qAS6R639jB3DWOKQKryjIjzE8DAQMVcMb6xwffJZGvVMBdBZ2mxCCUnDVzyJ5CCLB0YdB7DAoYSDCmCs8ca3930HO%3Dw900-h600-k-no-pi0-ya0-ro0-fo100!7i2508!8i1254?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+    "title": "Просмотренная панорама лобби Google Maps",
+    "panorama_id": "CIHM0ogKEICAgIDq856lTQ",
+    "capture_label": "март 2014",
+    "author_panel_date": "сентябрь 2014",
+    "author": "Yury Petrov",
+    "accessed": "2026-10-27",
+    "village_street_view_check": {
+      "point": [
+        49.090317,
+        53.37896
+      ],
+      "result": "At this point the UI said no Street View images; not a complete coverage survey."
+    }
+  },
+  {
+    "id": "S08",
+    "url": "https://adm-volgautes.ru/поселение/градостроительная-деятельность",
+    "title": "Муниципальные схемы",
+    "downloads": [
+      "https://adm-volgautes.ru/images/gradostroitelstvo/10000-PZZ_Volzhskij_Utes.zip",
+      "https://adm-volgautes.ru/images/gradostroitelstvo/karta_gr.zip",
+      "https://adm-volgautes.ru/images/gradostroitelstvo/karty_zon.zip"
+    ],
+    "role": "Просмотрены растровые карты; не импортированы как юридическая граница",
+    "accessed": "2026-10-27"
+  },
+  {
+    "id": "S09",
+    "url": "https://freesound.org/people/deadrobotmusic/sounds/687053/",
+    "download": "https://cdn.freesound.org/previews/687/687053_11532701-hq.mp3",
+    "title": "Forest Ambience 1",
+    "author": "deadrobotmusic",
+    "license": "CC0-1.0",
+    "file": "game/assets/audio/forest.mp3",
+    "recorded_in_volzhsky_utes": false,
+    "accessed": "2026-10-27"
+  },
+  {
+    "id": "S10",
+    "url": "https://freesound.org/people/TRP/sounds/568819/",
+    "title": "200906 Water waves lapping, lake, gentle, close, PEC 9am.flac",
+    "author": "TRP",
+    "license": "CC0-1.0",
+    "file": "game/assets/audio/lake.mp3",
+    "recorded_in_volzhsky_utes": false,
+    "accessed": "2026-10-27",
+    "download": "https://cdn.freesound.org/previews/568/568819_97550-hq.mp3"
+  },
+  {
+    "id": "S11",
+    "url": "https://volgacliff.ru/chem-zanyatsya/",
+    "title": "Инфраструктура и развлечения санатория",
+    "accessed": "2026-10-27"
+  },
+  {
+    "id": "S12",
+    "url": "https://adm-volgautes.ru/фотографии/category/4-п-волжский-утёс",
+    "title": "Муниципальная фотогалерея, четыре изображения",
+    "role": "Виды с высоты, склоны, жилая застройка",
+    "capture_date": "unknown",
+    "accessed": "2026-10-27"
+  }
+]
