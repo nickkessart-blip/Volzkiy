@@ -1,0 +1,592 @@
+[
+  {
+    "asset": "bathroomSink",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "39d4f19608cab7e0fed52303b2c689f5f51fae1bad9b6913cb53d838875e797e",
+    "runtimeFileSha256": "39d4f19608cab7e0fed52303b2c689f5f51fae1bad9b6913cb53d838875e797e",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "bathtub",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "54c405c7035aab63dc41e709dc3c50fc5bcfbc4cddc91ffc54188075a6d25d01",
+    "runtimeFileSha256": "54c405c7035aab63dc41e709dc3c50fc5bcfbc4cddc91ffc54188075a6d25d01",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "bedDouble",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "c49b33e7d797d2ba1111895587dba7ff63b17a712eb9b4ceeb40a598f73e476c",
+    "runtimeFileSha256": "c49b33e7d797d2ba1111895587dba7ff63b17a712eb9b4ceeb40a598f73e476c",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "bedSingle",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "ca00c63f9a12da3138d902b2f5f18e0360fb6e8a5ac42ccb4bc3f185724b65d1",
+    "runtimeFileSha256": "ca00c63f9a12da3138d902b2f5f18e0360fb6e8a5ac42ccb4bc3f185724b65d1",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "bench",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "ba05a6d23a5a5a44da016757632070e47ff7587ce10e2f6d6d52328b4cf5489b",
+    "runtimeFileSha256": "ba05a6d23a5a5a44da016757632070e47ff7587ce10e2f6d6d52328b4cf5489b",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "birchtree",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://quaternius.com/packs/ultimatestylizednature.html",
+    "conversionSource": "https://raw.githubusercontent.com/tilakpatell/tilakpatell.com/main/public/kit/nature/birchtree.glb",
+    "sourceSnapshotSha256": "3319d8c4d308f4fac97f8ef2f6b93d40053d2edf57cb7a5e6e574203a1d7938b",
+    "runtimeFileSha256": "26c23f4c086b64a8abaa909741307278a305348e77f6ac6bbe20b4a451951591",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "bookcaseOpen",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "750702218d68c062b15dfef6ab06a4014d1cfa8bd05f02e57c53b7e13bec157c",
+    "runtimeFileSha256": "750702218d68c062b15dfef6ab06a4014d1cfa8bd05f02e57c53b7e13bec157c",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "cardboardBoxClosed",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "4af079dca52960912764574950f0549ff2ae1224b3db1528718629473a2d5d81",
+    "runtimeFileSha256": "4af079dca52960912764574950f0549ff2ae1224b3db1528718629473a2d5d81",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "chair",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "c8a11eec93e89e31250ba91afc1b8d56c3bec7ae86640fd1239f595ff4180883",
+    "runtimeFileSha256": "c8a11eec93e89e31250ba91afc1b8d56c3bec7ae86640fd1239f595ff4180883",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "coatRackStanding",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "d8231c22dab63ceb9fc8678f6c8ceafc62afa8726b51a73b4ce349043d3cdc91",
+    "runtimeFileSha256": "d8231c22dab63ceb9fc8678f6c8ceafc62afa8726b51a73b4ce349043d3cdc91",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "dumpster",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/city-kit-roads",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "d87d4a812567d0e8b91c545387d758aa18f7652eb8fc0aed2513a83abb988dd6",
+    "runtimeFileSha256": "352376cc9c165619727b31e8187a3917e37a1a2a66e18639805509d238bae236",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "kitchenCabinet",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "7238c57778935ae25db5e57e9f7af3ba7068c71b005ff7cfbff3b6f3b1a13200",
+    "runtimeFileSha256": "7238c57778935ae25db5e57e9f7af3ba7068c71b005ff7cfbff3b6f3b1a13200",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "kitchenCabinetUpper",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "8f2496feed85a745ffb6e554075b8450d647f8f68b01d6a010fcac1510fc173a",
+    "runtimeFileSha256": "8f2496feed85a745ffb6e554075b8450d647f8f68b01d6a010fcac1510fc173a",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "kitchenFridge",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "8af4f4bbb1b5525ad8226e97926a5af60fa8fb20a3cb74dbda5328a9d320dbab",
+    "runtimeFileSha256": "8af4f4bbb1b5525ad8226e97926a5af60fa8fb20a3cb74dbda5328a9d320dbab",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "kitchenSink",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "7b9610277d71f00dcf1bba49cf4d98d77ce5177e84bf76c7da2f8893e542f743",
+    "runtimeFileSha256": "7b9610277d71f00dcf1bba49cf4d98d77ce5177e84bf76c7da2f8893e542f743",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "kitchenStove",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "3239edb36295dfca9530a9b9a6ad0aff98ce62e7cf8d13ca2a5a1a6b2a904656",
+    "runtimeFileSha256": "3239edb36295dfca9530a9b9a6ad0aff98ce62e7cf8d13ca2a5a1a6b2a904656",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "lampSquareCeiling",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "57066be51583d83ae60071e8179af275189cb2911ecb9fc24953bb930c8bf118",
+    "runtimeFileSha256": "57066be51583d83ae60071e8179af275189cb2911ecb9fc24953bb930c8bf118",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "loungeSofa",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "1886b811c0d3ad0d8525a4fd43adf4112c497c8e0ed906f06877ca3517f4c7dd",
+    "runtimeFileSha256": "1886b811c0d3ad0d8525a4fd43adf4112c497c8e0ed906f06877ca3517f4c7dd",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "mapletree",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://quaternius.com/packs/ultimatestylizednature.html",
+    "conversionSource": "https://raw.githubusercontent.com/tilakpatell/tilakpatell.com/main/public/kit/nature/mapletree.glb",
+    "sourceSnapshotSha256": "4b5247618bed9e26795004546bd734aa264e3db4e0e203fe03d1b2df968bc0e3",
+    "runtimeFileSha256": "c60939f9c2d26cdaead3a51d468ec6f0a98119f7e527f67a1b7825220767012b",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "pine",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://quaternius.com/packs/stylizednaturemegakit.html",
+    "conversionSource": "https://raw.githubusercontent.com/tilakpatell/tilakpatell.com/main/public/kit/naturemega/giantpine.glb",
+    "sourceSnapshotSha256": "f111b777888d5fec3388e3aa43fd67e1e9465f6f64dc3d5908f029f3ebbc4631",
+    "runtimeFileSha256": "8e88b5afeb99d04fd8548de4fb384c737706280777054360e7be51922c30a10b",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "rugRectangle",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "a989d2d59c04e3071e0c90388b113a9a8f339ce1814ef984c51cb6dcd7c8e0eb",
+    "runtimeFileSha256": "a989d2d59c04e3071e0c90388b113a9a8f339ce1814ef984c51cb6dcd7c8e0eb",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "table",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "ff1a94498d023957f4bc3ff6f55a7a82977d336dbf01a573b3364f03afe5ff61",
+    "runtimeFileSha256": "ff1a94498d023957f4bc3ff6f55a7a82977d336dbf01a573b3364f03afe5ff61",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "televisionVintage",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "eb144cc8fb1e7f761e3665226e4266c8868679421d21d6548f24d2abad7c67cf",
+    "runtimeFileSha256": "eb144cc8fb1e7f761e3665226e4266c8868679421d21d6548f24d2abad7c67cf",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "toilet",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "16165cfd03c56c2cb443b800570810a22ef770f65e7a468f6761d9dc14eaaeae",
+    "runtimeFileSha256": "16165cfd03c56c2cb443b800570810a22ef770f65e7a468f6761d9dc14eaaeae",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "trashcan",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "e0ccc1fe50cbd05386477fdff527171d1cf7c0de2ba7ff3233f8d9561feb2561",
+    "runtimeFileSha256": "e0ccc1fe50cbd05386477fdff527171d1cf7c0de2ba7ff3233f8d9561feb2561",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "walker",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://opengameart.org/content/animated-human-low-poly",
+    "conversionSource": "https://raw.githubusercontent.com/pengqianhan/campus-world-model/main/public/models/walker.glb",
+    "sourceSnapshotSha256": "b37c86ae4a77003278e184853625dd9c1c969d52a073747ebae59dd4314382d2",
+    "runtimeFileSha256": "b37c86ae4a77003278e184853625dd9c1c969d52a073747ebae59dd4314382d2",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "washer",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/furniture-kit",
+    "conversionSource": null,
+    "sourceSnapshotSha256": "0c9704df1817d2699b72305b96cde097c9558bacabaef2fd5ab1ff4c03b81abf",
+    "runtimeFileSha256": "0c9704df1817d2699b72305b96cde097c9558bacabaef2fd5ab1ff4c03b81abf",
+    "notes": "WebP extension declaration repaired in tree families; dumpster PNG embedded. Other edits to size, color and animations occur at runtime."
+  },
+  {
+    "asset": "animal-parrot",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/cube-pets",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/cube-pets/animal-parrot.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "6dab6be519add5add9733911f8ebd95b9e13d8996afc1f803f906d165012f99f",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "apple",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/food-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/food-kit/apple.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "80617eb699d267f4bc377415aff8e5397de4184b88d43974501b11bc3b5f33a1",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "bottle-oil",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/food-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/food-kit/bottle-oil.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "79dfca092185a696434f560ab626377ccf357ce6073c87f8e256c718d1a9e085",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "bowl-soup",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/food-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/food-kit/bowl-soup.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "c705ba30e46fe1e72162fdee0af6d1c0cd9b2e17ca89dc5ea0d9ab747d9e831d",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "bread",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/food-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/food-kit/bread.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "f21bd08e3bf28bec12dce82278e32fbd0cbcd92c6afd54f8031a4d960ead70ab",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "campfire-logs",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/nature-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/nature-kit/campfire-logs.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "181f80d3df59b345c96d2a51fcafaba58b1fc6c15999feaad9251809dd281e9b",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "can",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/food-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/food-kit/can.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "25b1882feccd99ba82ad39334f2bdbc05e931d3f91de173f9b5a855fec4ecf5c",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "candle",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/graveyard-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/graveyard-kit/candle.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "3964e85f258f7588c8c0b24b79410fc17f90d3a87442f7638128a5737705fde3",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "carrot",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/food-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/food-kit/carrot.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "6fe79d7fe695c035de72190b23269a151390025175479560f034bbed5e51465c",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "character-zombie",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/graveyard-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/graveyard-kit/character-zombie.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "5a75784b938d8e82049584e76c46e159a27b4c3d1dc48a5c24937d65181fcf5a",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "cooking-knife",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/food-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/food-kit/cooking-knife.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "2d7f7bd9543901ec61d1ef6f3b3d44c70de8755c2ba46a767692ca2d153734a3",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "crop-carrot",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/nature-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/nature-kit/crop-carrot.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "ac7ed575f975d7edc4d524ffda146fe4640e148f862381de09db00b2adf0c00e",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "cup-tea",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/food-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/food-kit/cup-tea.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "2c464a7a3263344c1379e118cd96a78d49eee52b096aeee7a5146ef46b8a0ec4",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "deer",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+    "conversionSource": "https://raw.githubusercontent.com/crisleyhguimaraes/space-ship/main/public/models/adventurers/deer.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "f387c6cabb3037077378f7aee3b2c5fadbf517e926e72817d4eab1a2c5401534",
+    "notes": "Complete Walk/Gallop/Idle clips from CC0 Quaternius conversion; optional skeleton root corrected to the actual common ancestor, without changing joints, skin weights or animation."
+  },
+  {
+    "asset": "firetruck",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/car-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/car-kit/firetruck.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "a22232e57b4e5f151d2c129932fdb570e9d328541d262a4d4b32e9a22599c52e",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "fish",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/food-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/food-kit/fish.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "4e0a385db54547264ed692e174cc7e001756262c71e8587acb22ec98e564146f",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "flower-purplea",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/nature-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/nature-kit/flower-purplea.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "d1091a0237e22d8f1bdb7f71a65deea0379e5294dfb489ae728e7b3b4783cc1f",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "gun_pistol",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://opengameart.org/content/low-poly-guns-pack",
+    "conversionSource": null,
+    "archiveMember": "OBJ/Pistol_1.obj + Pistol_1.mtl",
+    "runtimeFileSha256": "d5110985a76d0789910c76d4a0035e4fad4ef66eb8870d1ddf8c2b4cfb0e13e2",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ. 0.4: re-exported from original author FBX/OBJ; source material groups baked into vertex colors with one geometry primitive. No duplicated full geometry."
+  },
+  {
+    "asset": "gun_rifle",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://opengameart.org/content/low-poly-guns-pack",
+    "conversionSource": null,
+    "archiveMember": "OBJ/AssaultRifle_1.obj + AssaultRifle_1.mtl",
+    "runtimeFileSha256": "a0650ef5079c4d78ad9d65614be314eb3e22e26427d3e80a22ef515deb7f8638",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ. 0.4: re-exported from original author FBX/OBJ; source material groups baked into vertex colors with one geometry primitive. No duplicated full geometry."
+  },
+  {
+    "asset": "horse",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://quaternius.com/packs/farmanimal.html",
+    "conversionSource": "https://raw.githubusercontent.com/tilakpatell/tilakpatell.com/main/public/kit/farm/horse.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "36c5e7680c8dbbc80eded0d1c99c8d617ce1cc5ed0f6c44e17c21e3d70d82b92",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "lantern-glass",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/graveyard-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/graveyard-kit/lantern-glass.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "b2596ea8d6cc1a06988b03ec483138ab88c3ac4d155c46f6d53d9447b0ddd83a",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "log",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/nature-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/nature-kit/log.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "195d9694222c85c7334a75b884d1936b3379e645667b6fc10c9b0b70310886d1",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "meat-raw",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/food-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/food-kit/meat-raw.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "09b09ce3ca68f4b0a83d88cea906e477655de6c3a06d175121bfbf7ffe63606f",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "mug",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/food-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/food-kit/mug.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "a17f7527a52cbe809d68b715d06a02657b3542e9db57353a9b9c285c0992fb6d",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "plant-bushsmall",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/nature-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/nature-kit/plant-bushsmall.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "b75b3b86f9016d1ddfaf8dfe40013ef521ddedc54d995f7a5bb2aade0e6f0718",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "pot-lid",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/food-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/food-kit/pot-lid.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "18ffd668829578681d86d08a4658e294c80417d7cac876f2055af83c5ea9f4e3",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "pot",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/food-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/food-kit/pot.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "2a7fef212e994a570dca50cb21d73b62fe9d8b6618339ee29fa2e0e4be8909b3",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "raider",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://opengameart.org/content/animated-characters-pack",
+    "conversionSource": null,
+    "archiveMember": "FBX/Soldier_Male.fbx",
+    "runtimeFileSha256": "dec1d5d6dc074dda52445c3a6f1953dcf20a4be7cbe82871f47e8c529c5fe4f4",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ. 0.4: re-exported from original author FBX/OBJ; source material groups baked into vertex colors with one geometry primitive. No duplicated full geometry."
+  },
+  {
+    "asset": "rocks",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/graveyard-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/graveyard-kit/rocks.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "1d374d822f0b4cdb7e283206f9f644449466b28f32e3cdec785ba027e2d561b6",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "sedan",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/car-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/car-kit/sedan.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "36faef2dc604e12bac43dc15f39fe5d56d1c23bfe7a22ab03f43856de4a2db34",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "van",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://kenney.nl/assets/car-kit",
+    "conversionSource": "https://raw.githubusercontent.com/Hidencod/tge-assets/main/packs/car-kit/van.glb",
+    "archiveMember": null,
+    "runtimeFileSha256": "58ee6d0b068ed0f8f1b5d12b0377300ae81ded67c3053f5cd844f7885d96728d",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ."
+  },
+  {
+    "asset": "zombie",
+    "downloaded": "2026-10-28",
+    "license": "CC0-1.0",
+    "primarySource": "https://opengameart.org/content/animated-characters-pack",
+    "conversionSource": null,
+    "archiveMember": "FBX/Zombie_Male.fbx",
+    "runtimeFileSha256": "ce26a6b4e5b450fecd328b1ef904dbf961e648e83304c00ae77407f83c44c766",
+    "notes": "Original geometry. FBX/OBJ assets converted with three.js FBXLoader/OBJLoader and GLTFExporter. Temporary-parent scene root fixes for five Kenney nature models. Ignored skinned-mesh TRS channels removed from zombie/raider; bone animation retained. Runtime colors, sizing, animation selection and bird recoloring may differ. 0.4: re-exported from original author FBX/OBJ; source material groups baked into vertex colors with one geometry primitive. No duplicated full geometry."
+  }
+]

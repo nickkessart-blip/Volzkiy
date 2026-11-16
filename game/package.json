@@ -1,0 +1,14 @@
+{
+  "name": "rubezh-survival",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Offline Volzhsky Utyos survival prototype: loot, crafting, combat, quests, vehicles and seasons",
+  "scripts": {
+    "dev": "node ../tools/server.cjs",
+    "test": "node ../tools/validate.cjs && node ../tools/test_survival.cjs && node ../tools/test_gameplay_04.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
