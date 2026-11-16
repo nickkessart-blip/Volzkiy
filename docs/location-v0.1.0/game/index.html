@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#263730">
+  <title>РУБЕЖ — Волжский Утёс</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="scene" aria-label="Трёхмерная карта Волжского Утёса"></canvas>
+  <header class="topbar">
+    <a class="brand" href="#" id="brand-home" aria-label="Общий вид"><span class="brand-mark">Р</span><span>РУБЕЖ<small>ВОЛЖСКИЙ УТЁС</small></span></a>
+    <div class="project-state"><span class="live-dot"></span> АТЛАС ЛОКАЦИИ <span class="divider">/</span> 0.1.0</div>
+    <nav><button id="help-btn" title="Управление">?</button><button id="sound-btn" aria-pressed="false">Звук выкл.</button><button id="info-btn">О карте ↗</button></nav>
+  </header>
+  <aside id="sidebar" class="sidebar">
+    <div class="eyebrow">САМАРСКАЯ ОБЛАСТЬ · ШИГОНСКИЙ РАЙОН</div>
+    <h1>Место,<br>которое останется.</h1>
+    <p class="intro">Берег водохранилища, санаторий и посёлок. Географическая основа мира «Рубеж».</p>
+    <div class="map-stats"><div><b>1:1</b><span>масштаб</span></div><div><b id="building-count">81</b><span>здание в OSM</span></div><div><b>219 м</b><span>макс. в DEM</span></div></div>
+    <div class="section-title"><span>МЕСТА</span><button id="home-btn">Вся карта ↗</button></div>
+    <div id="places" class="places"></div>
+    <div class="layers">
+      <div class="section-title"><span>ВИД</span><span class="tiny">ЛЕТНИЙ ДЕНЬ</span></div>
+      <label class="check"><input id="trees" type="checkbox" checked><span>Растительность</span><span class="switch"></span></label>
+      <label class="check"><input id="evidence" type="checkbox"><span>Отметить оценки высот</span><span class="switch"></span></label>
+      <div class="quality-row"><label for="quality">Графика</label><select id="quality"><option value="low">620M / низкая</option><option value="minimum">Минимальная / без теней</option><option value="balanced">Средняя</option></select></div>
+      <label class="time-row" for="time">Освещение <output id="time-label">16:30</output></label><input id="time" type="range" min="8" max="19" step="0.25" value="16.5">
+    </div>
+    <div class="accuracy-note"><span>◈</span><p>Реальная планировка.<br><b>Высоты и фасады приближены.</b></p></div>
+  </aside>
+  <button id="sidebar-toggle" class="sidebar-toggle" title="Места и настройки">☰</button>
+  <div id="place-card" class="place-card" hidden><div class="eyebrow" id="place-type">ОБЪЕКТ</div><h2 id="place-name"></h2><p id="place-description"></p><span id="place-coordinates"></span></div>
+  <div class="compass" aria-label="Север"><span>С</span><svg id="compass-arrow" viewBox="0 0 44 44" aria-hidden="true"><path d="M22 4L29 28L22 24L15 28Z" fill="#e8b76d"/><path d="M22 40L15 16L22 20L29 16Z" fill="#b6bdb0"/></svg></div>
+  <div class="map-panel"><div class="map-panel-header"><span>ВОЛЖСКИЙ УТЁС</span><span>С ↑</span></div><canvas id="minimap" width="320" height="260" aria-label="Карта сверху, нажмите для перехода"></canvas><div class="map-scale"><span></span> 500 м</div></div>
+  <div class="bottom-controls"><button id="orbit-btn" class="active">Обзор</button><button id="walk-btn">На земле</button><button id="tour-btn">Автообзор</button><span class="keys-hint">WASD — движение · тянуть — обзор · колесо — масштаб</span></div>
+  <footer><span id="position-label">53.38000° N · 49.09800° E</span><span id="performance">Загрузка</span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a></footer>
+  <div class="touch-pad" id="touch-pad"><button data-x="0" data-z="1" class="up" aria-label="Вперёд">↑</button><button data-x="-1" data-z="0" aria-label="Влево">←</button><button data-x="0" data-z="-1" aria-label="Назад">↓</button><button data-x="1" data-z="0" aria-label="Вправо">→</button></div>
+  <div class="loader" id="loader"><div class="brand-mark">Р</div><h2>Волжский Утёс</h2><p id="load-text">Подготавливаю ландшафт и здания…</p><div class="loading-line"></div></div>
+  <div class="modal-backdrop" id="info-modal" hidden><article class="modal"><button class="close-modal" data-close="info-modal" aria-label="Закрыть">×</button><div class="eyebrow">ГЕОГРАФИЧЕСКАЯ ОСНОВА · 27.10.2026</div><h2>Что здесь реально</h2><p>Дороги, тропы, контуры зданий и берег взяты из OpenStreetMap. Рельеф — из сетки Mapzen / Tilezen Skadi N53E049. Масштаб: одна игровая единица равна одному метру.</p><div class="evidence-grid"><div><span class="evidence-dot mapped"></span><b>По картографическим данным</b><p>81 контур здания, 99 участков дорог и троп, положение ключевых объектов.</p></div><div><span class="evidence-dot estimated"></span><b>По фото, с оценками</b><p>Высоты зданий, фасады, ширина дорог, деревья и малые формы. Это ещё не точная копия посёлка.</p></div></div><p>У берега сетка высот сопряжена с контуром OSM в полосе 22 м. Уровень воды 53 м — справочная отметка, а не текущий замер. Лес показан условными деревьями внутри картографических лесных зон и парковых участков.</p><h3>Источники</h3><ul><li><a href="https://volgacliff.ru/" target="_blank" rel="noopener">Официальный сайт санатория: фото и видео</a></li><li><a href="https://www.putevka.com/srednyaya-polosa-rossii/samarskaya-oblast/volzhskiy-utes/scheme" target="_blank" rel="noopener">Опубликованная схема территории</a></li><li><a href="https://www.openstreetmap.org/way/852329877" target="_blank" rel="noopener">OpenStreetMap: посёлок</a></li><li><a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Terrain Tiles: данные высот</a></li></ul><p class="small">Звуки: Forest Ambience 1 — deadrobotmusic; Water waves lapping — TRP, Freesound, CC0. Это библиотечные записи, сделанные не в Волжском Утёсе. Оригинальные фото и панорамы в сборку не включены.</p><button id="export-btn" class="primary">Экспортировать ландшафт и здания в OBJ</button><p class="small">Сборка для осмотра локации. Выживание, зомби, бой и строительство ещё не добавлены.</p></article></div>
+  <div class="modal-backdrop" id="help-modal" hidden><article class="modal compact"><button class="close-modal" data-close="help-modal" aria-label="Закрыть">×</button><div class="eyebrow">ПОЛЕВОЙ АТЛАС</div><h2>Осмотр локации</h2><dl><dt>W A S D / стрелки</dt><dd>Перемещать точку обзора / идти.</dd><dt>Зажать мышь и двигать</dt><dd>Повернуть камеру. Работает и пальцем.</dd><dt>Колесо / + и −</dt><dd>Приблизить или отдалить обзор.</dd><dt>Shift</dt><dd>Ускорить перемещение.</dd><dt>M</dt><dd>Показать или скрыть список мест.</dd><dt>1–5</dt><dd>Перейти к первым пяти объектам.</dd><dt>На земле</dt><dd>Осмотр с высоты глаз; здания имеют внешние коллизии. Возврат — кнопка «Обзор».</dd></dl><p>На телефоне используйте стрелки внизу. Нажатие на миникарту переносит точку обзора. На слабом ноутбуке выберите минимальную графику и при необходимости отключите деревья.</p></article></div>
+  <div class="modal-backdrop" id="fatal" hidden><article class="modal compact"><h2>Не удалось открыть 3D</h2><p id="fatal-text">Проверьте, что в браузере включено аппаратное ускорение и доступен WebGL.</p><p>Схема местности есть в docs/MAP_OVERVIEW.png. Подробности запуска — в README_RU.md.</p></article></div>
+  <script src="vendor/three.min.js"></script>
+  <script src="js/world/location-data.js"></script>
+  <script src="js/world/material-data.js"></script>
+  <script src="js/core/Engine.js"></script>
+  <script src="js/core/Input.js"></script>
+  <script src="js/world/LocationWorld.js"></script>
+  <script src="js/core/SurveyController.js"></script>
+  <script src="js/core/AudioManager.js"></script>
+  <script src="js/ui/AtlasUI.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

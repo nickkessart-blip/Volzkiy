@@ -1,0 +1,9 @@
+{
+  "name": "rubezh-location-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline geographic foundation of Volzhsky Utyos",
+  "scripts": { "dev": "node ../tools/server.cjs", "test": "node ../tools/validate.cjs" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED"
+}
