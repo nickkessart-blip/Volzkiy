@@ -1,0 +1,46 @@
+[
+  {
+    "asset": "zombie",
+    "source": "Zombie_Male.fbx",
+    "meshes": [
+      {
+        "vertices": 12138,
+        "triangles": 4046,
+        "originalGroups": 158
+      }
+    ]
+  },
+  {
+    "asset": "raider",
+    "source": "Soldier_Male.fbx",
+    "meshes": [
+      {
+        "vertices": 8982,
+        "triangles": 2994,
+        "originalGroups": 127
+      }
+    ]
+  },
+  {
+    "asset": "gun_pistol",
+    "source": "Pistol_1.obj",
+    "meshes": [
+      {
+        "vertices": 3120,
+        "triangles": 1040,
+        "originalGroups": 5
+      }
+    ]
+  },
+  {
+    "asset": "gun_rifle",
+    "source": "AssaultRifle_1.obj",
+    "meshes": [
+      {
+        "vertices": 3768,
+        "triangles": 1256,
+        "originalGroups": 4
+      }
+    ]
+  }
+]

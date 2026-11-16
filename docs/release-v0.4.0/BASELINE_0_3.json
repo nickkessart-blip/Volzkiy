@@ -1,0 +1,7 @@
+{
+  "source": "RUBEZH_SURVIVAL_v0.3.0.zip",
+  "sha256": "ad4a6a2cb74d6df3899b5b8c986b41220468b766395a84559665ef5be6016d8e",
+  "audit": "RUBEZH_GAMEPLAY_REVIEW_RU.md",
+  "newBuild": "0.4.0",
+  "note": "Audited frozen source; development changes are made in the new 0.4 worktree. Previous releases remain in file version history."
+}

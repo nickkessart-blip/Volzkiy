@@ -1,0 +1,299 @@
+{
+  "version": "0.2.0",
+  "date": "2026-10-28",
+  "files": [
+    {
+      "file": "game/assets/audio/footstep_concrete_000.ogg",
+      "bytes": 5808,
+      "sha256": "d7267e183067757c92c169de2a379abea592cfca6b39bb2e8feea15221ad79fe",
+      "license": "CC0-1.0",
+      "provenance": "See ATTRIBUTION.md and ASSETS_v02.md"
+    },
+    {
+      "file": "game/assets/audio/footstep_concrete_001.ogg",
+      "bytes": 6308,
+      "sha256": "507a75eb19b897087855a3be3cf11a12d7fa37d143ad535eeebe0b8031c7325d",
+      "license": "CC0-1.0",
+      "provenance": "See ATTRIBUTION.md and ASSETS_v02.md"
+    },
+    {
+      "file": "game/assets/audio/footstep_grass_000.ogg",
+      "bytes": 8290,
+      "sha256": "9d49497777405d78d7cf7f2888e28277f3a23192300cfd1d79d54876b20f479f",
+      "license": "CC0-1.0",
+      "provenance": "See ATTRIBUTION.md and ASSETS_v02.md"
+    },
+    {
+      "file": "game/assets/audio/footstep_grass_001.ogg",
+      "bytes": 8313,
+      "sha256": "fb28781bd22b2eefdc14077f1adf5c94d7fe9c3a130194633b55f3e0d39d9f04",
+      "license": "CC0-1.0",
+      "provenance": "See ATTRIBUTION.md and ASSETS_v02.md"
+    },
+    {
+      "file": "game/assets/audio/footstep_wood_000.ogg",
+      "bytes": 5949,
+      "sha256": "5f1c252942a220d658121bd9417448cd19649ded9fff2ff15f6e50899373ce8e",
+      "license": "CC0-1.0",
+      "provenance": "See ATTRIBUTION.md and ASSETS_v02.md"
+    },
+    {
+      "file": "game/assets/audio/footstep_wood_001.ogg",
+      "bytes": 5929,
+      "sha256": "e4f68e1c9fd55b4dc8ca89ed2bbab6f200171bc54bdc18aa96b80d8e7336f462",
+      "license": "CC0-1.0",
+      "provenance": "See ATTRIBUTION.md and ASSETS_v02.md"
+    },
+    {
+      "file": "game/assets/audio/forest.mp3",
+      "bytes": 1125394,
+      "sha256": "42bdd46a29852a3df1a2a03b238dcffc93ebd2178c4016de9c2ea6eb61bb1f45",
+      "license": "CC0-1.0",
+      "provenance": "See ATTRIBUTION.md and ASSETS_v02.md"
+    },
+    {
+      "file": "game/assets/audio/lake.mp3",
+      "bytes": 3534192,
+      "sha256": "256c55aff55fed78e4ad2c5251f2a5d2ec91ea20b6d729010ee10fc15e1a7a3f",
+      "license": "CC0-1.0",
+      "provenance": "See ATTRIBUTION.md and ASSETS_v02.md"
+    },
+    {
+      "file": "game/assets/models/RUBEZH_TERRAIN_BUILDINGS.glb",
+      "bytes": 9001136,
+      "sha256": "1ef6c04dd84c48171cd9460aed274d99ce346138e671c139f31e5b4c5eb6e3f5",
+      "provenance": "Derived geographic geometry: OSM ODbL 1.0, Terrain Tiles attribution; original reconstructed details. See ATTRIBUTION.md"
+    },
+    {
+      "file": "game/assets/models/RUBEZH_TERRAIN_BUILDINGS.obj",
+      "bytes": 13565043,
+      "sha256": "8c20cfa079094e9f2ad3f2c1417c0237cfba0c03107752adea85a6f01ed53a80",
+      "provenance": "Derived geographic geometry: OSM ODbL 1.0, Terrain Tiles attribution; original reconstructed details. See ATTRIBUTION.md"
+    },
+    {
+      "file": "game/assets/models/bathroomSink.glb",
+      "bytes": 22536,
+      "sha256": "39d4f19608cab7e0fed52303b2c689f5f51fae1bad9b6913cb53d838875e797e",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/bathtub.glb",
+      "bytes": 35500,
+      "sha256": "54c405c7035aab63dc41e709dc3c50fc5bcfbc4cddc91ffc54188075a6d25d01",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/bedDouble.glb",
+      "bytes": 23368,
+      "sha256": "c49b33e7d797d2ba1111895587dba7ff63b17a712eb9b4ceeb40a598f73e476c",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/bedSingle.glb",
+      "bytes": 18636,
+      "sha256": "ca00c63f9a12da3138d902b2f5f18e0360fb6e8a5ac42ccb4bc3f185724b65d1",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/bench.glb",
+      "bytes": 10756,
+      "sha256": "ba05a6d23a5a5a44da016757632070e47ff7587ce10e2f6d6d52328b4cf5489b",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/birchtree.glb",
+      "bytes": 796460,
+      "sha256": "26c23f4c086b64a8abaa909741307278a305348e77f6ac6bbe20b4a451951591",
+      "creator": "Quaternius",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/bookcaseOpen.glb",
+      "bytes": 18020,
+      "sha256": "750702218d68c062b15dfef6ab06a4014d1cfa8bd05f02e57c53b7e13bec157c",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/cardboardBoxClosed.glb",
+      "bytes": 5400,
+      "sha256": "4af079dca52960912764574950f0549ff2ae1224b3db1528718629473a2d5d81",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/chair.glb",
+      "bytes": 10756,
+      "sha256": "c8a11eec93e89e31250ba91afc1b8d56c3bec7ae86640fd1239f595ff4180883",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/coatRackStanding.glb",
+      "bytes": 13288,
+      "sha256": "d8231c22dab63ceb9fc8678f6c8ceafc62afa8726b51a73b4ce349043d3cdc91",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/dumpster.glb",
+      "bytes": 35868,
+      "sha256": "352376cc9c165619727b31e8187a3917e37a1a2a66e18639805509d238bae236",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/kitchenCabinet.glb",
+      "bytes": 10444,
+      "sha256": "7238c57778935ae25db5e57e9f7af3ba7068c71b005ff7cfbff3b6f3b1a13200",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/kitchenCabinetUpper.glb",
+      "bytes": 8168,
+      "sha256": "8f2496feed85a745ffb6e554075b8450d647f8f68b01d6a010fcac1510fc173a",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/kitchenFridge.glb",
+      "bytes": 20116,
+      "sha256": "8af4f4bbb1b5525ad8226e97926a5af60fa8fb20a3cb74dbda5328a9d320dbab",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/kitchenSink.glb",
+      "bytes": 23480,
+      "sha256": "7b9610277d71f00dcf1bba49cf4d98d77ce5177e84bf76c7da2f8893e542f743",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/kitchenStove.glb",
+      "bytes": 54324,
+      "sha256": "3239edb36295dfca9530a9b9a6ad0aff98ce62e7cf8d13ca2a5a1a6b2a904656",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/lampSquareCeiling.glb",
+      "bytes": 5628,
+      "sha256": "57066be51583d83ae60071e8179af275189cb2911ecb9fc24953bb930c8bf118",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/loungeSofa.glb",
+      "bytes": 9644,
+      "sha256": "1886b811c0d3ad0d8525a4fd43adf4112c497c8e0ed906f06877ca3517f4c7dd",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/mapletree.glb",
+      "bytes": 569396,
+      "sha256": "c60939f9c2d26cdaead3a51d468ec6f0a98119f7e527f67a1b7825220767012b",
+      "creator": "Quaternius",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/pine.glb",
+      "bytes": 1271652,
+      "sha256": "8e88b5afeb99d04fd8548de4fb384c737706280777054360e7be51922c30a10b",
+      "creator": "Quaternius",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/rugRectangle.glb",
+      "bytes": 3188,
+      "sha256": "a989d2d59c04e3071e0c90388b113a9a8f339ce1814ef984c51cb6dcd7c8e0eb",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/table.glb",
+      "bytes": 8196,
+      "sha256": "ff1a94498d023957f4bc3ff6f55a7a82977d336dbf01a573b3364f03afe5ff61",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/televisionVintage.glb",
+      "bytes": 19392,
+      "sha256": "eb144cc8fb1e7f761e3665226e4266c8868679421d21d6548f24d2abad7c67cf",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/toilet.glb",
+      "bytes": 18112,
+      "sha256": "16165cfd03c56c2cb443b800570810a22ef770f65e7a468f6761d9dc14eaaeae",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/trashcan.glb",
+      "bytes": 6452,
+      "sha256": "e0ccc1fe50cbd05386477fdff527171d1cf7c0de2ba7ff3233f8d9561feb2561",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/walker.glb",
+      "bytes": 555568,
+      "sha256": "b37c86ae4a77003278e184853625dd9c1c969d52a073747ebae59dd4314382d2",
+      "creator": "Quaternius",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/models/washer.glb",
+      "bytes": 48104,
+      "sha256": "0c9704df1817d2699b72305b96cde097c9558bacabaef2fd5ab1ff4c03b81abf",
+      "creator": "Kenney",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "game/assets/textures/asphalt_128.png",
+      "bytes": 22554,
+      "sha256": "b1af17e6a2022c57f40ed7fbe789bfecf69b6dd1efe8ef69b7cc4aef87eed4a9",
+      "provenance": "Original procedural project material"
+    },
+    {
+      "file": "game/assets/textures/concrete_128.png",
+      "bytes": 18808,
+      "sha256": "ca837e9ebf870e1b7d14b579d04013e4d77907131251d071f1393269292d41d8",
+      "provenance": "Original procedural project material"
+    },
+    {
+      "file": "game/assets/textures/curtain_wall_study_512.png",
+      "bytes": 1582,
+      "sha256": "1e9040bb5505a7348585966d20f69da4e0b0f90379ef1bbb23cd696ad2f95906",
+      "provenance": "Original procedural project material"
+    },
+    {
+      "file": "game/assets/textures/grass_128.png",
+      "bytes": 22198,
+      "sha256": "8145e635370d1b91bf6ac4faeaa122a021aba4e336e54855b71a4e6c8071a5c0",
+      "provenance": "Original procedural project material"
+    },
+    {
+      "file": "game/assets/textures/rust_128.png",
+      "bytes": 27061,
+      "sha256": "f832d3aa4918bdda69f66287f12f6ed59f347b1a16412028e608aa28ad88e6dc",
+      "provenance": "Original procedural project material"
+    },
+    {
+      "file": "game/assets/textures/sand_128.png",
+      "bytes": 19306,
+      "sha256": "5a2fb75466bad9153f6f0ecb1e989f3677852f412af442dcbd60330fb0833eaa",
+      "provenance": "Original procedural project material"
+    }
+  ]
+}

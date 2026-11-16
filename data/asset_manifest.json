@@ -1,0 +1,474 @@
+[
+  {
+    "name": "animal-parrot",
+    "file": "game/assets/models/animal-parrot.glb",
+    "bytes": 162612,
+    "sha256": "6dab6be519add5add9733911f8ebd95b9e13d8996afc1f803f906d165012f99f",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "apple",
+    "file": "game/assets/models/apple.glb",
+    "bytes": 25120,
+    "sha256": "80617eb699d267f4bc377415aff8e5397de4184b88d43974501b11bc3b5f33a1",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "bathroomSink",
+    "file": "game/assets/models/bathroomSink.glb",
+    "bytes": 22536,
+    "sha256": "39d4f19608cab7e0fed52303b2c689f5f51fae1bad9b6913cb53d838875e797e",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "bathtub",
+    "file": "game/assets/models/bathtub.glb",
+    "bytes": 35500,
+    "sha256": "54c405c7035aab63dc41e709dc3c50fc5bcfbc4cddc91ffc54188075a6d25d01",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "bedDouble",
+    "file": "game/assets/models/bedDouble.glb",
+    "bytes": 23368,
+    "sha256": "c49b33e7d797d2ba1111895587dba7ff63b17a712eb9b4ceeb40a598f73e476c",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "bedSingle",
+    "file": "game/assets/models/bedSingle.glb",
+    "bytes": 18636,
+    "sha256": "ca00c63f9a12da3138d902b2f5f18e0360fb6e8a5ac42ccb4bc3f185724b65d1",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "bench",
+    "file": "game/assets/models/bench.glb",
+    "bytes": 10756,
+    "sha256": "ba05a6d23a5a5a44da016757632070e47ff7587ce10e2f6d6d52328b4cf5489b",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "birchtree",
+    "file": "game/assets/models/birchtree.glb",
+    "bytes": 796460,
+    "sha256": "26c23f4c086b64a8abaa909741307278a305348e77f6ac6bbe20b4a451951591",
+    "license": "CC0-1.0",
+    "creator": "Quaternius"
+  },
+  {
+    "name": "bookcaseOpen",
+    "file": "game/assets/models/bookcaseOpen.glb",
+    "bytes": 18020,
+    "sha256": "750702218d68c062b15dfef6ab06a4014d1cfa8bd05f02e57c53b7e13bec157c",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "bottle-oil",
+    "file": "game/assets/models/bottle-oil.glb",
+    "bytes": 21232,
+    "sha256": "79dfca092185a696434f560ab626377ccf357ce6073c87f8e256c718d1a9e085",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "bowl-soup",
+    "file": "game/assets/models/bowl-soup.glb",
+    "bytes": 21932,
+    "sha256": "c705ba30e46fe1e72162fdee0af6d1c0cd9b2e17ca89dc5ea0d9ab747d9e831d",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "bread",
+    "file": "game/assets/models/bread.glb",
+    "bytes": 20204,
+    "sha256": "f21bd08e3bf28bec12dce82278e32fbd0cbcd92c6afd54f8031a4d960ead70ab",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "campfire-logs",
+    "file": "game/assets/models/campfire-logs.glb",
+    "bytes": 9272,
+    "sha256": "181f80d3df59b345c96d2a51fcafaba58b1fc6c15999feaad9251809dd281e9b",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "can",
+    "file": "game/assets/models/can.glb",
+    "bytes": 24444,
+    "sha256": "25b1882feccd99ba82ad39334f2bdbc05e931d3f91de173f9b5a855fec4ecf5c",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "candle",
+    "file": "game/assets/models/candle.glb",
+    "bytes": 17800,
+    "sha256": "3964e85f258f7588c8c0b24b79410fc17f90d3a87442f7638128a5737705fde3",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "cardboardBoxClosed",
+    "file": "game/assets/models/cardboardBoxClosed.glb",
+    "bytes": 5400,
+    "sha256": "4af079dca52960912764574950f0549ff2ae1224b3db1528718629473a2d5d81",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "carrot",
+    "file": "game/assets/models/carrot.glb",
+    "bytes": 27108,
+    "sha256": "6fe79d7fe695c035de72190b23269a151390025175479560f034bbed5e51465c",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "chair",
+    "file": "game/assets/models/chair.glb",
+    "bytes": 10756,
+    "sha256": "c8a11eec93e89e31250ba91afc1b8d56c3bec7ae86640fd1239f595ff4180883",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "character-zombie",
+    "file": "game/assets/models/character-zombie.glb",
+    "bytes": 254212,
+    "sha256": "5a75784b938d8e82049584e76c46e159a27b4c3d1dc48a5c24937d65181fcf5a",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "coatRackStanding",
+    "file": "game/assets/models/coatRackStanding.glb",
+    "bytes": 13288,
+    "sha256": "d8231c22dab63ceb9fc8678f6c8ceafc62afa8726b51a73b4ce349043d3cdc91",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "cooking-knife",
+    "file": "game/assets/models/cooking-knife.glb",
+    "bytes": 16116,
+    "sha256": "2d7f7bd9543901ec61d1ef6f3b3d44c70de8755c2ba46a767692ca2d153734a3",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "crop-carrot",
+    "file": "game/assets/models/crop-carrot.glb",
+    "bytes": 12648,
+    "sha256": "ac7ed575f975d7edc4d524ffda146fe4640e148f862381de09db00b2adf0c00e",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "cup-tea",
+    "file": "game/assets/models/cup-tea.glb",
+    "bytes": 20520,
+    "sha256": "2c464a7a3263344c1379e118cd96a78d49eee52b096aeee7a5146ef46b8a0ec4",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "deer",
+    "file": "game/assets/models/deer.glb",
+    "bytes": 117700,
+    "sha256": "f387c6cabb3037077378f7aee3b2c5fadbf517e926e72817d4eab1a2c5401534",
+    "license": "CC0-1.0",
+    "creator": "Quaternius"
+  },
+  {
+    "name": "dumpster",
+    "file": "game/assets/models/dumpster.glb",
+    "bytes": 35868,
+    "sha256": "352376cc9c165619727b31e8187a3917e37a1a2a66e18639805509d238bae236",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "firetruck",
+    "file": "game/assets/models/firetruck.glb",
+    "bytes": 244684,
+    "sha256": "a22232e57b4e5f151d2c129932fdb570e9d328541d262a4d4b32e9a22599c52e",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "fish",
+    "file": "game/assets/models/fish.glb",
+    "bytes": 42412,
+    "sha256": "4e0a385db54547264ed692e174cc7e001756262c71e8587acb22ec98e564146f",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "flower-purplea",
+    "file": "game/assets/models/flower-purplea.glb",
+    "bytes": 7100,
+    "sha256": "d1091a0237e22d8f1bdb7f71a65deea0379e5294dfb489ae728e7b3b4783cc1f",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "gun_pistol",
+    "file": "game/assets/models/gun_pistol.glb",
+    "bytes": 113544,
+    "sha256": "d5110985a76d0789910c76d4a0035e4fad4ef66eb8870d1ddf8c2b4cfb0e13e2",
+    "license": "CC0-1.0",
+    "creator": "Quaternius"
+  },
+  {
+    "name": "gun_rifle",
+    "file": "game/assets/models/gun_rifle.glb",
+    "bytes": 136884,
+    "sha256": "a0650ef5079c4d78ad9d65614be314eb3e22e26427d3e80a22ef515deb7f8638",
+    "license": "CC0-1.0",
+    "creator": "Quaternius"
+  },
+  {
+    "name": "horse",
+    "file": "game/assets/models/horse.glb",
+    "bytes": 198136,
+    "sha256": "36c5e7680c8dbbc80eded0d1c99c8d617ce1cc5ed0f6c44e17c21e3d70d82b92",
+    "license": "CC0-1.0",
+    "creator": "Quaternius"
+  },
+  {
+    "name": "kitchenCabinet",
+    "file": "game/assets/models/kitchenCabinet.glb",
+    "bytes": 10444,
+    "sha256": "7238c57778935ae25db5e57e9f7af3ba7068c71b005ff7cfbff3b6f3b1a13200",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "kitchenCabinetUpper",
+    "file": "game/assets/models/kitchenCabinetUpper.glb",
+    "bytes": 8168,
+    "sha256": "8f2496feed85a745ffb6e554075b8450d647f8f68b01d6a010fcac1510fc173a",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "kitchenFridge",
+    "file": "game/assets/models/kitchenFridge.glb",
+    "bytes": 20116,
+    "sha256": "8af4f4bbb1b5525ad8226e97926a5af60fa8fb20a3cb74dbda5328a9d320dbab",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "kitchenSink",
+    "file": "game/assets/models/kitchenSink.glb",
+    "bytes": 23480,
+    "sha256": "7b9610277d71f00dcf1bba49cf4d98d77ce5177e84bf76c7da2f8893e542f743",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "kitchenStove",
+    "file": "game/assets/models/kitchenStove.glb",
+    "bytes": 54324,
+    "sha256": "3239edb36295dfca9530a9b9a6ad0aff98ce62e7cf8d13ca2a5a1a6b2a904656",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "lampSquareCeiling",
+    "file": "game/assets/models/lampSquareCeiling.glb",
+    "bytes": 5628,
+    "sha256": "57066be51583d83ae60071e8179af275189cb2911ecb9fc24953bb930c8bf118",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "lantern-glass",
+    "file": "game/assets/models/lantern-glass.glb",
+    "bytes": 29584,
+    "sha256": "b2596ea8d6cc1a06988b03ec483138ab88c3ac4d155c46f6d53d9447b0ddd83a",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "log",
+    "file": "game/assets/models/log.glb",
+    "bytes": 14276,
+    "sha256": "195d9694222c85c7334a75b884d1936b3379e645667b6fc10c9b0b70310886d1",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "loungeSofa",
+    "file": "game/assets/models/loungeSofa.glb",
+    "bytes": 9644,
+    "sha256": "1886b811c0d3ad0d8525a4fd43adf4112c497c8e0ed906f06877ca3517f4c7dd",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "mapletree",
+    "file": "game/assets/models/mapletree.glb",
+    "bytes": 569396,
+    "sha256": "c60939f9c2d26cdaead3a51d468ec6f0a98119f7e527f67a1b7825220767012b",
+    "license": "CC0-1.0",
+    "creator": "Quaternius"
+  },
+  {
+    "name": "meat-raw",
+    "file": "game/assets/models/meat-raw.glb",
+    "bytes": 20684,
+    "sha256": "09b09ce3ca68f4b0a83d88cea906e477655de6c3a06d175121bfbf7ffe63606f",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "mug",
+    "file": "game/assets/models/mug.glb",
+    "bytes": 30980,
+    "sha256": "a17f7527a52cbe809d68b715d06a02657b3542e9db57353a9b9c285c0992fb6d",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "pine",
+    "file": "game/assets/models/pine.glb",
+    "bytes": 1271652,
+    "sha256": "8e88b5afeb99d04fd8548de4fb384c737706280777054360e7be51922c30a10b",
+    "license": "CC0-1.0",
+    "creator": "Quaternius"
+  },
+  {
+    "name": "plant-bushsmall",
+    "file": "game/assets/models/plant-bushsmall.glb",
+    "bytes": 3196,
+    "sha256": "b75b3b86f9016d1ddfaf8dfe40013ef521ddedc54d995f7a5bb2aade0e6f0718",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "pot-lid",
+    "file": "game/assets/models/pot-lid.glb",
+    "bytes": 21728,
+    "sha256": "18ffd668829578681d86d08a4658e294c80417d7cac876f2055af83c5ea9f4e3",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "pot",
+    "file": "game/assets/models/pot.glb",
+    "bytes": 29640,
+    "sha256": "2a7fef212e994a570dca50cb21d73b62fe9d8b6618339ee29fa2e0e4be8909b3",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "raider",
+    "file": "game/assets/models/raider.glb",
+    "bytes": 1051004,
+    "sha256": "dec1d5d6dc074dda52445c3a6f1953dcf20a4be7cbe82871f47e8c529c5fe4f4",
+    "license": "CC0-1.0",
+    "creator": "Quaternius"
+  },
+  {
+    "name": "rocks",
+    "file": "game/assets/models/rocks.glb",
+    "bytes": 47836,
+    "sha256": "1d374d822f0b4cdb7e283206f9f644449466b28f32e3cdec785ba027e2d561b6",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "rugRectangle",
+    "file": "game/assets/models/rugRectangle.glb",
+    "bytes": 3188,
+    "sha256": "a989d2d59c04e3071e0c90388b113a9a8f339ce1814ef984c51cb6dcd7c8e0eb",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "sedan",
+    "file": "game/assets/models/sedan.glb",
+    "bytes": 184504,
+    "sha256": "36faef2dc604e12bac43dc15f39fe5d56d1c23bfe7a22ab03f43856de4a2db34",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "table",
+    "file": "game/assets/models/table.glb",
+    "bytes": 8196,
+    "sha256": "ff1a94498d023957f4bc3ff6f55a7a82977d336dbf01a573b3364f03afe5ff61",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "televisionVintage",
+    "file": "game/assets/models/televisionVintage.glb",
+    "bytes": 19392,
+    "sha256": "eb144cc8fb1e7f761e3665226e4266c8868679421d21d6548f24d2abad7c67cf",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "toilet",
+    "file": "game/assets/models/toilet.glb",
+    "bytes": 18112,
+    "sha256": "16165cfd03c56c2cb443b800570810a22ef770f65e7a468f6761d9dc14eaaeae",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "trashcan",
+    "file": "game/assets/models/trashcan.glb",
+    "bytes": 6452,
+    "sha256": "e0ccc1fe50cbd05386477fdff527171d1cf7c0de2ba7ff3233f8d9561feb2561",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "van",
+    "file": "game/assets/models/van.glb",
+    "bytes": 187952,
+    "sha256": "58ee6d0b068ed0f8f1b5d12b0377300ae81ded67c3053f5cd844f7885d96728d",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "walker",
+    "file": "game/assets/models/walker.glb",
+    "bytes": 555568,
+    "sha256": "b37c86ae4a77003278e184853625dd9c1c969d52a073747ebae59dd4314382d2",
+    "license": "CC0-1.0",
+    "creator": "Quaternius"
+  },
+  {
+    "name": "washer",
+    "file": "game/assets/models/washer.glb",
+    "bytes": 48104,
+    "sha256": "0c9704df1817d2699b72305b96cde097c9558bacabaef2fd5ab1ff4c03b81abf",
+    "license": "CC0-1.0",
+    "creator": "Kenney"
+  },
+  {
+    "name": "zombie",
+    "file": "game/assets/models/zombie.glb",
+    "bytes": 1237888,
+    "sha256": "ce26a6b4e5b450fecd328b1ef904dbf961e648e83304c00ae77407f83c44c766",
+    "license": "CC0-1.0",
+    "creator": "Quaternius"
+  }
+]
