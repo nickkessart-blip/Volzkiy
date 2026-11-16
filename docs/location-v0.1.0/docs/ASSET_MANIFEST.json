@@ -1,0 +1,145 @@
+{
+  "date": "2026-10-27",
+  "assets": [
+    {
+      "file": "game/assets/audio/forest.mp3",
+      "kind": "sound",
+      "bytes": 1125394,
+      "sha256": "42bdd46a29852a3df1a2a03b238dcffc93ebd2178c4016de9c2ea6eb61bb1f45",
+      "source": "S09",
+      "license": "CC0-1.0",
+      "geographicAuthenticity": "library_recording_not_local"
+    },
+    {
+      "file": "game/assets/audio/lake.mp3",
+      "kind": "sound",
+      "bytes": 3534192,
+      "sha256": "256c55aff55fed78e4ad2c5251f2a5d2ec91ea20b6d729010ee10fc15e1a7a3f",
+      "source": "S10",
+      "license": "CC0-1.0",
+      "geographicAuthenticity": "library_recording_not_local"
+    },
+    {
+      "file": "game/assets/models/RUBEZH_TERRAIN_BUILDINGS.glb",
+      "kind": "model",
+      "bytes": 4341432,
+      "sha256": "16865c400179053a00881ea962b494c15b6f5e96d33691183c5f1092c7366640",
+      "source": "OSM_and_Tilezen_derived",
+      "references": [
+        "S02",
+        "S03",
+        "S05",
+        "S06"
+      ],
+      "heightAccuracy": "estimated",
+      "includes": [
+        "terrain",
+        "building_volumes",
+        "facade_details"
+      ],
+      "excludes": [
+        "trees",
+        "roads",
+        "water",
+        "lamps"
+      ]
+    },
+    {
+      "file": "game/assets/models/RUBEZH_TERRAIN_BUILDINGS.obj",
+      "kind": "model",
+      "bytes": 6517217,
+      "sha256": "5843ec065f2e21e12d730ab928a1ddb4bdb18e3ac536a18556a932716ac5fd7b",
+      "source": "OSM_and_Tilezen_derived",
+      "references": [
+        "S02",
+        "S03",
+        "S05",
+        "S06"
+      ],
+      "heightAccuracy": "estimated",
+      "includes": [
+        "terrain",
+        "building_volumes",
+        "facade_details"
+      ],
+      "excludes": [
+        "trees",
+        "roads",
+        "water",
+        "lamps"
+      ]
+    },
+    {
+      "file": "game/assets/textures/asphalt_128.png",
+      "kind": "texture",
+      "bytes": 22554,
+      "sha256": "b1af17e6a2022c57f40ed7fbe789bfecf69b6dd1efe8ef69b7cc4aef87eed4a9",
+      "source": "original_procedural",
+      "references": [
+        "S03",
+        "S04"
+      ],
+      "photographicPixelsCopied": false
+    },
+    {
+      "file": "game/assets/textures/concrete_128.png",
+      "kind": "texture",
+      "bytes": 18808,
+      "sha256": "ca837e9ebf870e1b7d14b579d04013e4d77907131251d071f1393269292d41d8",
+      "source": "original_procedural",
+      "references": [
+        "S03",
+        "S04"
+      ],
+      "photographicPixelsCopied": false
+    },
+    {
+      "file": "game/assets/textures/curtain_wall_study_512.png",
+      "kind": "texture",
+      "bytes": 1582,
+      "sha256": "1e9040bb5505a7348585966d20f69da4e0b0f90379ef1bbb23cd696ad2f95906",
+      "source": "original_procedural",
+      "references": [
+        "S03",
+        "S04"
+      ],
+      "photographicPixelsCopied": false
+    },
+    {
+      "file": "game/assets/textures/grass_128.png",
+      "kind": "texture",
+      "bytes": 22198,
+      "sha256": "8145e635370d1b91bf6ac4faeaa122a021aba4e336e54855b71a4e6c8071a5c0",
+      "source": "original_procedural",
+      "references": [
+        "S03",
+        "S04"
+      ],
+      "photographicPixelsCopied": false
+    },
+    {
+      "file": "game/assets/textures/rust_128.png",
+      "kind": "texture",
+      "bytes": 27061,
+      "sha256": "f832d3aa4918bdda69f66287f12f6ed59f347b1a16412028e608aa28ad88e6dc",
+      "source": "original_procedural",
+      "references": [
+        "S03",
+        "S04"
+      ],
+      "photographicPixelsCopied": false
+    },
+    {
+      "file": "game/assets/textures/sand_128.png",
+      "kind": "texture",
+      "bytes": 19306,
+      "sha256": "5a2fb75466bad9153f6f0ecb1e989f3677852f412af442dcbd60330fb0833eaa",
+      "source": "original_procedural",
+      "references": [
+        "S03",
+        "S04"
+      ],
+      "photographicPixelsCopied": false
+    }
+  ]
+}
