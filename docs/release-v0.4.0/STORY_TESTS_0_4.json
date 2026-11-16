@@ -1,0 +1,421 @@
+{
+  "pass": true,
+  "events": [
+    {
+      "label": "Intro",
+      "quest": 1,
+      "hours": 0,
+      "kg": 4.029999999999999,
+      "items": [
+        {
+          "id": "water",
+          "qty": 1
+        },
+        {
+          "id": "bread",
+          "qty": 1
+        },
+        {
+          "id": "canned",
+          "qty": 1
+        },
+        {
+          "id": "crowbar",
+          "qty": 1
+        },
+        {
+          "id": "pot",
+          "qty": 1
+        },
+        {
+          "id": "matches",
+          "qty": 1
+        },
+        {
+          "id": "bandage",
+          "qty": 2
+        },
+        {
+          "id": "wood",
+          "qty": 3
+        },
+        {
+          "id": "tea_leaf",
+          "qty": 1
+        },
+        {
+          "id": "seed",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "label": "Supplies from real store loot",
+      "quest": 2,
+      "hours": 0,
+      "kg": 5.629999999999999,
+      "items": [
+        {
+          "id": "water",
+          "qty": 2
+        },
+        {
+          "id": "bread",
+          "qty": 1
+        },
+        {
+          "id": "canned",
+          "qty": 4
+        },
+        {
+          "id": "crowbar",
+          "qty": 1
+        },
+        {
+          "id": "pot",
+          "qty": 1
+        },
+        {
+          "id": "matches",
+          "qty": 1
+        },
+        {
+          "id": "bandage",
+          "qty": 2
+        },
+        {
+          "id": "wood",
+          "qty": 3
+        },
+        {
+          "id": "tea_leaf",
+          "qty": 1
+        },
+        {
+          "id": "seed",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "label": "Tea made from actual supplies",
+      "quest": 3,
+      "hours": 0.08,
+      "kg": 5.6,
+      "items": [
+        {
+          "id": "water",
+          "qty": 1
+        },
+        {
+          "id": "bread",
+          "qty": 1
+        },
+        {
+          "id": "canned",
+          "qty": 4
+        },
+        {
+          "id": "crowbar",
+          "qty": 1
+        },
+        {
+          "id": "pot",
+          "qty": 1
+        },
+        {
+          "id": "matches",
+          "qty": 1
+        },
+        {
+          "id": "bandage",
+          "qty": 2
+        },
+        {
+          "id": "wood",
+          "qty": 3
+        },
+        {
+          "id": "seed",
+          "qty": 2
+        },
+        {
+          "id": "bottle",
+          "qty": 1
+        },
+        {
+          "id": "tea",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "label": "Library note",
+      "quest": 4,
+      "hours": 0.08,
+      "kg": 5.63,
+      "items": [
+        {
+          "id": "water",
+          "qty": 1
+        },
+        {
+          "id": "bread",
+          "qty": 1
+        },
+        {
+          "id": "canned",
+          "qty": 4
+        },
+        {
+          "id": "crowbar",
+          "qty": 1
+        },
+        {
+          "id": "pot",
+          "qty": 1
+        },
+        {
+          "id": "matches",
+          "qty": 1
+        },
+        {
+          "id": "bandage",
+          "qty": 2
+        },
+        {
+          "id": "wood",
+          "qty": 3
+        },
+        {
+          "id": "seed",
+          "qty": 2
+        },
+        {
+          "id": "bottle",
+          "qty": 1
+        },
+        {
+          "id": "tea",
+          "qty": 1
+        },
+        {
+          "id": "library_note",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "label": "Guaranteed relay kit crafted and handed in",
+      "quest": 5,
+      "hours": 0.26,
+      "kg": 6.87,
+      "items": [
+        {
+          "id": "water",
+          "qty": 1
+        },
+        {
+          "id": "bread",
+          "qty": 1
+        },
+        {
+          "id": "canned",
+          "qty": 4
+        },
+        {
+          "id": "crowbar",
+          "qty": 1
+        },
+        {
+          "id": "pot",
+          "qty": 1
+        },
+        {
+          "id": "matches",
+          "qty": 1
+        },
+        {
+          "id": "bandage",
+          "qty": 2
+        },
+        {
+          "id": "wood",
+          "qty": 3
+        },
+        {
+          "id": "seed",
+          "qty": 2
+        },
+        {
+          "id": "bottle",
+          "qty": 1
+        },
+        {
+          "id": "tea",
+          "qty": 1
+        },
+        {
+          "id": "library_note",
+          "qty": 1
+        },
+        {
+          "id": "tools",
+          "qty": 1
+        },
+        {
+          "id": "wire",
+          "qty": 1
+        },
+        {
+          "id": "bunker_key",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "label": "Protocol and beacon",
+      "quest": 6,
+      "hours": 0.26,
+      "kg": 7.67,
+      "items": [
+        {
+          "id": "water",
+          "qty": 1
+        },
+        {
+          "id": "bread",
+          "qty": 1
+        },
+        {
+          "id": "canned",
+          "qty": 4
+        },
+        {
+          "id": "crowbar",
+          "qty": 1
+        },
+        {
+          "id": "pot",
+          "qty": 1
+        },
+        {
+          "id": "matches",
+          "qty": 1
+        },
+        {
+          "id": "bandage",
+          "qty": 2
+        },
+        {
+          "id": "wood",
+          "qty": 3
+        },
+        {
+          "id": "seed",
+          "qty": 2
+        },
+        {
+          "id": "bottle",
+          "qty": 1
+        },
+        {
+          "id": "tea",
+          "qty": 1
+        },
+        {
+          "id": "library_note",
+          "qty": 1
+        },
+        {
+          "id": "tools",
+          "qty": 1
+        },
+        {
+          "id": "wire",
+          "qty": 1
+        },
+        {
+          "id": "bunker_key",
+          "qty": 1
+        },
+        {
+          "id": "beacon",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "label": "Manual beacon and radio reply",
+      "quest": 7,
+      "hours": 0.26,
+      "kg": 6.87,
+      "items": [
+        {
+          "id": "water",
+          "qty": 1
+        },
+        {
+          "id": "bread",
+          "qty": 1
+        },
+        {
+          "id": "canned",
+          "qty": 4
+        },
+        {
+          "id": "crowbar",
+          "qty": 1
+        },
+        {
+          "id": "pot",
+          "qty": 1
+        },
+        {
+          "id": "matches",
+          "qty": 1
+        },
+        {
+          "id": "bandage",
+          "qty": 2
+        },
+        {
+          "id": "wood",
+          "qty": 3
+        },
+        {
+          "id": "seed",
+          "qty": 2
+        },
+        {
+          "id": "bottle",
+          "qty": 1
+        },
+        {
+          "id": "tea",
+          "qty": 1
+        },
+        {
+          "id": "library_note",
+          "qty": 1
+        },
+        {
+          "id": "tools",
+          "qty": 1
+        },
+        {
+          "id": "wire",
+          "qty": 1
+        },
+        {
+          "id": "bunker_key",
+          "qty": 1
+        }
+      ]
+    }
+  ],
+  "final": null,
+  "saveVersion": 4,
+  "method": "Controlled route with teleports and isolated craft time. No questIndex assignment or item injection. Real container loot, recipes, NPC hand-ins, interactive notes and manual beacon; save/load after every chapter. This does not measure combat balance or human route duration.",
+  "errors": []
+}

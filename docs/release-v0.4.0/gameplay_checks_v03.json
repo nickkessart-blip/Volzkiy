@@ -1,0 +1,97 @@
+{
+  "results": [
+    {
+      "name": "All apartment room types and usable paths",
+      "pass": true,
+      "data": {
+        "checked": 120,
+        "types": {
+          "1": 30,
+          "2": 38,
+          "3": 38,
+          "4": 11,
+          "5": 3
+        },
+        "bad": []
+      }
+    },
+    {
+      "name": "Public interiors, zombie navigation and local assets",
+      "pass": true,
+      "data": [
+        {
+          "id": "store",
+          "walkable": true,
+          "actors": 3,
+          "nodes": 12,
+          "finite": true
+        },
+        {
+          "id": "library",
+          "walkable": true,
+          "actors": 2,
+          "nodes": 13,
+          "finite": true
+        },
+        {
+          "id": "bunker",
+          "walkable": true,
+          "actors": 5,
+          "nodes": 7,
+          "finite": true
+        }
+      ]
+    },
+    {
+      "name": "Save/load restores current interior and consumed container",
+      "pass": true,
+      "data": {
+        "same": true,
+        "clock": 16.5,
+        "context": "bunker",
+        "rounds": 12,
+        "container": 0
+      }
+    },
+    {
+      "name": "Gun hits visible enemy, is stopped by a wall, ammo is spent",
+      "pass": true,
+      "data": {
+        "hit": true,
+        "wallStopped": true,
+        "ammoAfterOne": 11,
+        "ammoAfterTwo": 10
+      }
+    },
+    {
+      "name": "Death creates recoverable bag and respawns at home",
+      "pass": true,
+      "data": {
+        "had": 4,
+        "remaining": 0,
+        "bag": 4,
+        "home": "4:1:apartment:1"
+      }
+    },
+    {
+      "name": "Driving consumes fuel, trunk persists and exit is safe",
+      "pass": true,
+      "data": {
+        "fuel": 4.998950400000043,
+        "before": 5,
+        "speed": 8.000000000000005,
+        "finite": true,
+        "exit": true
+      }
+    },
+    {
+      "name": "Pause freezes nutrition, crop growth and enemies",
+      "pass": true,
+      "data": {
+        "same": true,
+        "actors": true
+      }
+    }
+  ],
+  "errors": []
+}

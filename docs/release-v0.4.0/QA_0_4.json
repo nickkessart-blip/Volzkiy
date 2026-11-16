@@ -1,0 +1,97 @@
+{
+  "build": "0.4.0",
+  "date": "2026-10-29",
+  "result": "pass",
+  "checks": {
+    "legacyState": 13,
+    "newState": 26,
+    "browser": 17,
+    "extra": 7,
+    "total": 63
+  },
+  "story": {
+    "chapters": 7,
+    "completed": 7,
+    "pass": true,
+    "method": "Controlled route with teleports and isolated craft time. No questIndex assignment or item injection. Real container loot, recipes, NPC hand-ins, interactive notes and manual beacon; save/load after every chapter. This does not measure combat balance or human route duration."
+  },
+  "apartments": {
+    "fixtures": 180,
+    "allPass": true,
+    "houses": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      17,
+      18,
+      19
+    ],
+    "roomCounts": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "doors": 956,
+  "entrances": 48,
+  "memory": [
+    {
+      "pass": true,
+      "textures": [
+        112,
+        112,
+        112,
+        112,
+        112,
+        112,
+        112,
+        112,
+        112,
+        112,
+        112
+      ]
+    },
+    {
+      "pass": true,
+      "textures": [
+        113,
+        113,
+        113,
+        113,
+        113,
+        113,
+        113,
+        113,
+        113,
+        113,
+        113
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "limits": [
+    "Software WebGL renderer; not measured on GeForce 620M",
+    "Chromium mobile emulation; not a physical Android test",
+    "Controlled teleports/fixtures; not human blind playthrough or combat balance proof",
+    "Audio technical checks; no artistic listening assessment"
+  ],
+  "visualStage": "A selected; full art update follows gameplay gates",
+  "evidence": [
+    "STATE_TESTS_0_4.json",
+    "BROWSER_TESTS_0_4.json",
+    "EXTRA_TESTS_0_4.json",
+    "STORY_TESTS_0_4.json",
+    "ASSET_REPAIR_0_4.json"
+  ]
+}

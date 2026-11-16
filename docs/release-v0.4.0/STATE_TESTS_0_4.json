@@ -1,0 +1,106 @@
+[
+  {
+    "name": "R09: material arrivals at 25 different times use one stack",
+    "pass": true
+  },
+  {
+    "name": "Food batches retain expiry and cooling metadata through transfer",
+    "pass": true
+  },
+  {
+    "name": "R10: transferred coat and mask stop protecting immediately",
+    "pass": true
+  },
+  {
+    "name": "R11: fresh meat is chosen when spoiled meat is also present",
+    "pass": true
+  },
+  {
+    "name": "Spoiled-only recipe fails atomically",
+    "pass": true
+  },
+  {
+    "name": "R12: freshness never increases across summer/autumn/winter boundaries",
+    "pass": true
+  },
+  {
+    "name": "Long-term decay is independent of frame stepping and reload",
+    "pass": true
+  },
+  {
+    "name": "R13: tea returns its bottle and keeps the pot",
+    "pass": true
+  },
+  {
+    "name": "R13: boiling retains the filled bottle without empty duplication",
+    "pass": true
+  },
+  {
+    "name": "R13: planting and watering return packaging",
+    "pass": true
+  },
+  {
+    "name": "R25: unattended craft finishes but cannot be picked up at another stove",
+    "pass": true
+  },
+  {
+    "name": "Fire cannot perform more work than remaining fuel permits",
+    "pass": true
+  },
+  {
+    "name": "Night kitchen pauses when pump has the only circuit",
+    "pass": true
+  },
+  {
+    "name": "Power choice produces morning water and consumes the empty bottle only once",
+    "pass": true
+  },
+  {
+    "name": "Refrigeration improves preservation, never creates freshness or credits outside storage",
+    "pass": true
+  },
+  {
+    "name": "R24: salt extends storage with thirst cost; pepper benefits hot food",
+    "pass": true
+  },
+  {
+    "name": "Guaranteed relay kit exists for 200 world seeds",
+    "pass": true
+  },
+  {
+    "name": "Side quest reward is atomic, one-time and saved",
+    "pass": true
+  },
+  {
+    "name": "No calories are created by any recipe",
+    "pass": true
+  },
+  {
+    "name": "R20: proximity visit cannot complete manual final action",
+    "pass": true
+  },
+  {
+    "name": "Death containers do not regenerate after 72 hours",
+    "pass": true
+  },
+  {
+    "name": "Save version 3 migrates equipment and initializes new infrastructure",
+    "pass": true
+  },
+  {
+    "name": "Version 4 roundtrip includes cold storage, circuit selection, side quests and elevator floors",
+    "pass": true
+  },
+  {
+    "name": "Thermos filling consumes hot batch without reheating an older batch",
+    "pass": true
+  },
+  {
+    "name": "Unclaimed bottle returns survive completely full storage and pack",
+    "pass": true
+  },
+  {
+    "name": "NPC does not accept cold tea as a promised hot drink",
+    "pass": true
+  }
+]

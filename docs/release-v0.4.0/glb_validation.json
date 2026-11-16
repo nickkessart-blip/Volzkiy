@@ -1,0 +1,668 @@
+{
+  "date": "2026-10-28",
+  "validator": "Khronos glTF Validator",
+  "results": [
+    {
+      "file": "RUBEZH_TERRAIN_BUILDINGS.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "messages": []
+    },
+    {
+      "file": "animal-parrot.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 7,
+      "messages": []
+    },
+    {
+      "file": "apple.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "bathroomSink.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 3,
+      "messages": []
+    },
+    {
+      "file": "bathtub.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 3,
+      "messages": []
+    },
+    {
+      "file": "bedDouble.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 8,
+      "messages": []
+    },
+    {
+      "file": "bedSingle.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 6,
+      "messages": []
+    },
+    {
+      "file": "bench.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "birchtree.glb",
+      "errors": 0,
+      "warnings": 10,
+      "infos": 1,
+      "messages": [
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/0/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/1/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/2/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/3/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/4/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/5/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/6/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/7/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/8/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/9/primitives/0/material"
+        }
+      ]
+    },
+    {
+      "file": "bookcaseOpen.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "bottle-oil.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "bowl-soup.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "bread.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "campfire-logs.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 4,
+      "messages": []
+    },
+    {
+      "file": "can.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "candle.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "cardboardBoxClosed.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 2,
+      "messages": []
+    },
+    {
+      "file": "carrot.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "chair.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "character-zombie.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 6,
+      "messages": []
+    },
+    {
+      "file": "coatRackStanding.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "cooking-knife.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "crop-carrot.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 4,
+      "messages": []
+    },
+    {
+      "file": "cup-tea.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "deer.glb",
+      "errors": 0,
+      "warnings": 1,
+      "infos": 1,
+      "messages": [
+        {
+          "code": "NODE_SKINNED_MESH_LOCAL_TRANSFORMS",
+          "message": "Local transforms will not affect a skinned mesh.",
+          "severity": 1,
+          "pointer": "/nodes/47"
+        }
+      ]
+    },
+    {
+      "file": "dumpster.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 3,
+      "messages": []
+    },
+    {
+      "file": "firetruck.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 6,
+      "messages": []
+    },
+    {
+      "file": "fish.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "flower-purplea.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 4,
+      "messages": []
+    },
+    {
+      "file": "gun_pistol.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "messages": []
+    },
+    {
+      "file": "gun_rifle.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "messages": []
+    },
+    {
+      "file": "horse.glb",
+      "errors": 0,
+      "warnings": 2,
+      "infos": 2,
+      "messages": [
+        {
+          "code": "NODE_SKINNED_MESH_NON_ROOT",
+          "message": "Node with a skinned mesh is not root. Parent transforms will not affect a skinned mesh.",
+          "severity": 1,
+          "pointer": "/nodes/1"
+        },
+        {
+          "code": "NODE_SKINNED_MESH_LOCAL_TRANSFORMS",
+          "message": "Local transforms will not affect a skinned mesh.",
+          "severity": 1,
+          "pointer": "/nodes/1"
+        }
+      ]
+    },
+    {
+      "file": "kitchenCabinet.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 5,
+      "messages": []
+    },
+    {
+      "file": "kitchenCabinetUpper.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 4,
+      "messages": []
+    },
+    {
+      "file": "kitchenFridge.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 7,
+      "messages": []
+    },
+    {
+      "file": "kitchenSink.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 8,
+      "messages": []
+    },
+    {
+      "file": "kitchenStove.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 6,
+      "messages": []
+    },
+    {
+      "file": "lampSquareCeiling.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 2,
+      "messages": []
+    },
+    {
+      "file": "lantern-glass.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "log.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 4,
+      "messages": []
+    },
+    {
+      "file": "loungeSofa.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 2,
+      "messages": []
+    },
+    {
+      "file": "mapletree.glb",
+      "errors": 0,
+      "warnings": 10,
+      "infos": 1,
+      "messages": [
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/0/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/1/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/2/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/3/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/4/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/5/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/6/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/7/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/8/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/9/primitives/0/material"
+        }
+      ]
+    },
+    {
+      "file": "meat-raw.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "mug.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "pine.glb",
+      "errors": 0,
+      "warnings": 10,
+      "infos": 1,
+      "messages": [
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/0/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/1/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/2/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/3/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/4/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/5/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/6/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/7/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/8/primitives/0/material"
+        },
+        {
+          "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+          "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+          "severity": 1,
+          "pointer": "/meshes/9/primitives/0/material"
+        }
+      ]
+    },
+    {
+      "file": "plant-bushsmall.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 3,
+      "messages": []
+    },
+    {
+      "file": "pot-lid.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "pot.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "raider.glb",
+      "errors": 0,
+      "warnings": 2,
+      "infos": 33,
+      "messages": [
+        {
+          "code": "NODE_SKINNED_MESH_NON_ROOT",
+          "message": "Node with a skinned mesh is not root. Parent transforms will not affect a skinned mesh.",
+          "severity": 1,
+          "pointer": "/nodes/0"
+        },
+        {
+          "code": "NODE_SKINNED_MESH_LOCAL_TRANSFORMS",
+          "message": "Local transforms will not affect a skinned mesh.",
+          "severity": 1,
+          "pointer": "/nodes/0"
+        }
+      ]
+    },
+    {
+      "file": "rocks.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "rugRectangle.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 2,
+      "messages": []
+    },
+    {
+      "file": "sedan.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 5,
+      "messages": []
+    },
+    {
+      "file": "table.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "messages": []
+    },
+    {
+      "file": "televisionVintage.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 4,
+      "messages": []
+    },
+    {
+      "file": "toilet.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 4,
+      "messages": []
+    },
+    {
+      "file": "trashcan.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 2,
+      "messages": []
+    },
+    {
+      "file": "van.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 5,
+      "messages": []
+    },
+    {
+      "file": "walker.glb",
+      "errors": 0,
+      "warnings": 2,
+      "infos": 1,
+      "messages": [
+        {
+          "code": "NODE_SKINNED_MESH_NON_ROOT",
+          "message": "Node with a skinned mesh is not root. Parent transforms will not affect a skinned mesh.",
+          "severity": 1,
+          "pointer": "/nodes/51"
+        },
+        {
+          "code": "NODE_SKINNED_MESH_LOCAL_TRANSFORMS",
+          "message": "Local transforms will not affect a skinned mesh.",
+          "severity": 1,
+          "pointer": "/nodes/51"
+        }
+      ]
+    },
+    {
+      "file": "washer.glb",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 6,
+      "messages": []
+    },
+    {
+      "file": "zombie.glb",
+      "errors": 0,
+      "warnings": 2,
+      "infos": 33,
+      "messages": [
+        {
+          "code": "NODE_SKINNED_MESH_NON_ROOT",
+          "message": "Node with a skinned mesh is not root. Parent transforms will not affect a skinned mesh.",
+          "severity": 1,
+          "pointer": "/nodes/0"
+        },
+        {
+          "code": "NODE_SKINNED_MESH_LOCAL_TRANSFORMS",
+          "message": "Local transforms will not affect a skinned mesh.",
+          "severity": 1,
+          "pointer": "/nodes/0"
+        }
+      ]
+    }
+  ]
+}

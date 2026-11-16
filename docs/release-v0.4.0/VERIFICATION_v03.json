@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-28",
+  "build": "0.3.0",
+  "nodeScenarios": 13,
+  "browserGameplayScenarios": 7,
+  "browserStoryScenarios": 7,
+  "apartmentVariantsChecked": 120,
+  "nativeHardwareBenchmark": false,
+  "windowsScriptsExecuted": false,
+  "httpRequestsInFinalOfflineTest": 0,
+  "gltfValidation": {
+    "files": 60,
+    "errors": 0,
+    "warnings": 39
+  },
+  "screenshots": 9,
+  "limits": [
+    "Steering/collision/animation and scene streaming are first implementations, not full tactical AI or full physics.",
+    "Selected snapshots and scripted scenarios are not an hours-long manual playthrough.",
+    "No GeForce 620M benchmark; Windows BAT/PowerShell not executed in this Linux workspace."
+  ],
+  "textOnlyPatch": {
+    "ready": true,
+    "models": 59,
+    "items": 59,
+    "recipes": 15,
+    "audioEmbedded": true,
+    "save": true,
+    "context": "4:1:apartment:1",
+    "errors": [],
+    "httpRequests": 0
+  },
+  "browserErrors": [],
+  "modelMaterialMode": "Lambert palette for newly converted characters and weapons"
+}
