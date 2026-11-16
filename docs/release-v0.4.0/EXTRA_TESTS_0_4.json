@@ -1,0 +1,66 @@
+{
+  "tests": [
+    {
+      "name": "FOV rejects a silent target behind; sees one in front",
+      "pass": true,
+      "behind": "wander",
+      "front": "chase"
+    },
+    {
+      "name": "Listener notices noise outside ordinary hearing range",
+      "pass": true,
+      "listener": "investigate",
+      "walker": "wander"
+    },
+    {
+      "name": "Raider telegraphs an aimed shot, can miss, and reloads a finite magazine",
+      "pass": true,
+      "aiming": true,
+      "avoided": true,
+      "reloaded": true,
+      "ammo": 0
+    },
+    {
+      "name": "Death leaves a persistent bag, enables fists and marks outdoor body",
+      "pass": true,
+      "weapon": "fists",
+      "marker": "Оставленные вещи"
+    },
+    {
+      "name": "Master=0 also mutes currently allocated SFX voices",
+      "pass": true,
+      "levels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "393px mobile inventory has no horizontal page overflow",
+      "pass": true
+    },
+    {
+      "name": "Mobile vehicle pedal release does not leave throttle stuck",
+      "pass": true,
+      "before": true,
+      "after": false
+    }
+  ],
+  "errors": [],
+  "method": "Controlled stationary AI fixtures with unoccluded LOS and navigation overrides, isolated death/mute tests, Chromium mobile emulation (not physical Android)."
+}

@@ -1,0 +1,9084 @@
+{
+  "method": "Controlled regression tests in local offline WebGL build. Teleports and fixtures are used; this is not a blind player run or a GeForce 620M benchmark.",
+  "tests": [
+    {
+      "name": "R01: first E opens the same grandmother shown in the prompt",
+      "pass": true,
+      "data": {
+        "pass": true,
+        "label": "Бабушка",
+        "panel": "dialog",
+        "quest": 1
+      }
+    },
+    {
+      "name": "No movement or animation time advances during pause",
+      "pass": true,
+      "data": {
+        "pass": true
+      }
+    },
+    {
+      "name": "Four movement directions agree with actual avatar -Z forward",
+      "pass": true,
+      "data": {
+        "pass": true,
+        "rows": [
+          {
+            "direction": [
+              1,
+              0
+            ],
+            "dot": 1
+          },
+          {
+            "direction": [
+              -1,
+              0
+            ],
+            "dot": 1
+          },
+          {
+            "direction": [
+              0,
+              1
+            ],
+            "dot": 1
+          },
+          {
+            "direction": [
+              0,
+              -1
+            ],
+            "dot": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "R03: RMB remains held during LMB press/release",
+      "pass": true,
+      "data": {
+        "pass": true,
+        "both": {
+          "l": true,
+          "r": true
+        },
+        "after": {
+          "l": false,
+          "r": true
+        }
+      }
+    },
+    {
+      "name": "R04: touch camera drag cannot fire the weapon",
+      "pass": true,
+      "data": {
+        "pass": true
+      }
+    },
+    {
+      "name": "R02/R14: drive, exit using real E input, conserve partial-tank fuel",
+      "pass": true,
+      "data": {
+        "pass": true,
+        "exit": true,
+        "poured": false,
+        "before": 36.9,
+        "after": 36.9
+      }
+    },
+    {
+      "name": "R05/R06: 100 actor spawn/render/dispose cycles keep texture allocation bounded",
+      "pass": true,
+      "data": {
+        "pass": true,
+        "textures": [
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112,
+          112
+        ]
+      }
+    },
+    {
+      "name": "Expanded stairs ascend and descend by collision surfaces",
+      "pass": true,
+      "data": {
+        "pass": true,
+        "top": 2.8,
+        "bottom": 0,
+        "traces": [
+          {
+            "end": [
+              -1.05,
+              1.4,
+              -2.3
+            ]
+          },
+          {
+            "end": [
+              1.05,
+              1.4,
+              -2.3
+            ]
+          },
+          {
+            "end": [
+              1.05,
+              2.8,
+              2.3
+            ]
+          },
+          {
+            "end": [
+              1.05,
+              1.4,
+              -2.3
+            ]
+          },
+          {
+            "end": [
+              -1.05,
+              1.4,
+              -2.3
+            ]
+          },
+          {
+            "end": [
+              -1.05,
+              0,
+              2.3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Elevator night gate, pause, arrival and safe save in transit",
+      "pass": true,
+      "data": {
+        "pass": true,
+        "day": false,
+        "night": true,
+        "stopped": true,
+        "y": 5.6,
+        "savedPosition": [
+          0,
+          0,
+          -4.25
+        ],
+        "saveFloor": 0
+      }
+    },
+    {
+      "name": "All 48 stairwells and 956 apartment doors have clear landing access",
+      "pass": true,
+      "data": {
+        "pass": true,
+        "count": 956,
+        "errors": []
+      }
+    },
+    {
+      "name": "R01: wall blocks nearby kitchen interaction",
+      "pass": true,
+      "data": {
+        "pass": true,
+        "visible": false,
+        "target": "Аптечный шкафчик"
+      }
+    },
+    {
+      "name": "R25: a night cooking job finishes during four-hour sleep at its source",
+      "pass": true,
+      "data": {
+        "pass": true,
+        "elapsed": 3.9999999999999907,
+        "job": {
+          "drinkBorn": null,
+          "id": "tea",
+          "remaining": 0,
+          "station": "stove",
+          "spice": "",
+          "needs": {
+            "water": 1,
+            "tea_leaf": 1
+          },
+          "ready": true,
+          "location": "4:1:apartment:1:stove",
+          "finishedAt": 0.07999999999999999
+        }
+      }
+    },
+    {
+      "name": "Save/load roundtrip restores expanded apartment and new systems",
+      "pass": true,
+      "data": {
+        "pass": true,
+        "version": 4
+      }
+    },
+    {
+      "name": "180 apartment fixtures: rooms and interactive furniture reachable",
+      "pass": true,
+      "data": {
+        "count": 180,
+        "failed": []
+      }
+    },
+    {
+      "name": "R06: 50 residential enter/render/exit cycles do not leak skeleton textures",
+      "pass": true,
+      "data": {
+        "pass": true,
+        "textures": [
+          113,
+          113,
+          113,
+          113,
+          113,
+          113,
+          113,
+          113,
+          113,
+          113,
+          113
+        ]
+      }
+    },
+    {
+      "name": "R20: beacon cannot finish through proximity or in daylight, manual night action completes",
+      "pass": true,
+      "data": {
+        "pass": true,
+        "proximity": true,
+        "day": false,
+        "night": true,
+        "quest": 7
+      }
+    },
+    {
+      "name": "R32: master zero mutes effects, music, ambience and footsteps",
+      "pass": true,
+      "data": {
+        "pass": true,
+        "levels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "apartments": [
+    {
+      "house": 17,
+      "entrance": 1,
+      "floor": 0,
+      "number": 1,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 17,
+      "entrance": 1,
+      "floor": 0,
+      "number": 2,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 17,
+      "entrance": 1,
+      "floor": 3,
+      "number": 7,
+      "roomCount": 5,
+      "area": 130.56,
+      "walkableCells": 1452,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-4",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        },
+        {
+          "i": 4,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 17,
+      "entrance": 1,
+      "floor": 3,
+      "number": 8,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 17,
+      "entrance": 1,
+      "floor": 5,
+      "number": 11,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 1000,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 1,
+      "floor": 0,
+      "number": 1,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 766,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 1,
+      "floor": 0,
+      "number": 2,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 1,
+      "floor": 0,
+      "number": 3,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 1,
+      "floor": 2,
+      "number": 7,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 766,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 1,
+      "floor": 2,
+      "number": 8,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 1,
+      "floor": 2,
+      "number": 9,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 1,
+      "floor": 4,
+      "number": 13,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 1,
+      "floor": 4,
+      "number": 14,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 1,
+      "floor": 4,
+      "number": 15,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 1,
+      "floor": 0,
+      "number": 1,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 1,
+      "floor": 0,
+      "number": 2,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1030,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 1,
+      "floor": 0,
+      "number": 3,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 1,
+      "floor": 2,
+      "number": 7,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 1,
+      "floor": 2,
+      "number": 8,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1028,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 1,
+      "floor": 2,
+      "number": 9,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 1,
+      "floor": 4,
+      "number": 13,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 1,
+      "floor": 4,
+      "number": 14,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1030,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 1,
+      "floor": 4,
+      "number": 15,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 1,
+      "floor": 0,
+      "number": 1,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 1,
+      "floor": 0,
+      "number": 2,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1036,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 1,
+      "floor": 0,
+      "number": 3,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 1,
+      "floor": 2,
+      "number": 7,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 1,
+      "floor": 2,
+      "number": 8,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 1,
+      "floor": 2,
+      "number": 9,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 1,
+      "floor": 4,
+      "number": 13,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 1,
+      "floor": 4,
+      "number": 14,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1028,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 1,
+      "floor": 4,
+      "number": 15,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 1,
+      "floor": 0,
+      "number": 1,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 766,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 1,
+      "floor": 0,
+      "number": 2,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 1,
+      "floor": 0,
+      "number": 3,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 1000,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 1,
+      "floor": 4,
+      "number": 25,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 766,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 1,
+      "floor": 4,
+      "number": 26,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1030,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 1,
+      "floor": 4,
+      "number": 27,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 1006,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 1,
+      "floor": 8,
+      "number": 49,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 1,
+      "floor": 8,
+      "number": 50,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 1,
+      "floor": 8,
+      "number": 51,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 994,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 1,
+      "floor": 0,
+      "number": 1,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 766,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 1,
+      "floor": 0,
+      "number": 2,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 1,
+      "floor": 0,
+      "number": 3,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 1,
+      "floor": 2,
+      "number": 7,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 1,
+      "floor": 2,
+      "number": 8,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 1,
+      "floor": 2,
+      "number": 9,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 1,
+      "floor": 4,
+      "number": 13,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 1,
+      "floor": 4,
+      "number": 14,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 1,
+      "floor": 4,
+      "number": 15,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 542,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 11,
+      "entrance": 1,
+      "floor": 0,
+      "number": 1,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 11,
+      "entrance": 1,
+      "floor": 0,
+      "number": 2,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 11,
+      "entrance": 1,
+      "floor": 0,
+      "number": 3,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 994,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 11,
+      "entrance": 1,
+      "floor": 4,
+      "number": 17,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 11,
+      "entrance": 1,
+      "floor": 4,
+      "number": 18,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1028,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 11,
+      "entrance": 1,
+      "floor": 4,
+      "number": 19,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 1000,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 11,
+      "entrance": 1,
+      "floor": 8,
+      "number": 33,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 11,
+      "entrance": 1,
+      "floor": 8,
+      "number": 34,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 11,
+      "entrance": 1,
+      "floor": 8,
+      "number": 35,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 994,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 9,
+      "entrance": 1,
+      "floor": 0,
+      "number": 1,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 9,
+      "entrance": 1,
+      "floor": 0,
+      "number": 2,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1030,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 9,
+      "entrance": 1,
+      "floor": 0,
+      "number": 3,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 9,
+      "entrance": 1,
+      "floor": 2,
+      "number": 7,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 9,
+      "entrance": 1,
+      "floor": 2,
+      "number": 8,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 9,
+      "entrance": 1,
+      "floor": 2,
+      "number": 9,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 9,
+      "entrance": 1,
+      "floor": 4,
+      "number": 13,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 766,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 9,
+      "entrance": 1,
+      "floor": 4,
+      "number": 14,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1036,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 9,
+      "entrance": 1,
+      "floor": 4,
+      "number": 15,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 542,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 4,
+      "entrance": 1,
+      "floor": 0,
+      "number": 1,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 4,
+      "entrance": 1,
+      "floor": 0,
+      "number": 2,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 4,
+      "entrance": 1,
+      "floor": 0,
+      "number": 3,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 542,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 4,
+      "entrance": 1,
+      "floor": 2,
+      "number": 7,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 766,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 4,
+      "entrance": 1,
+      "floor": 2,
+      "number": 8,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 4,
+      "entrance": 1,
+      "floor": 2,
+      "number": 9,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 4,
+      "entrance": 1,
+      "floor": 4,
+      "number": 13,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 766,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 4,
+      "entrance": 1,
+      "floor": 4,
+      "number": 14,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1030,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 4,
+      "entrance": 1,
+      "floor": 4,
+      "number": 15,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 7,
+      "entrance": 1,
+      "floor": 0,
+      "number": 1,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 7,
+      "entrance": 1,
+      "floor": 0,
+      "number": 2,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1028,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 7,
+      "entrance": 1,
+      "floor": 0,
+      "number": 3,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 7,
+      "entrance": 1,
+      "floor": 2,
+      "number": 7,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 7,
+      "entrance": 1,
+      "floor": 2,
+      "number": 8,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1028,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 7,
+      "entrance": 1,
+      "floor": 2,
+      "number": 9,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 7,
+      "entrance": 1,
+      "floor": 4,
+      "number": 13,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 766,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 7,
+      "entrance": 1,
+      "floor": 4,
+      "number": 14,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 7,
+      "entrance": 1,
+      "floor": 4,
+      "number": 15,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 8,
+      "entrance": 1,
+      "floor": 0,
+      "number": 1,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 8,
+      "entrance": 1,
+      "floor": 0,
+      "number": 2,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 8,
+      "entrance": 1,
+      "floor": 0,
+      "number": 3,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 8,
+      "entrance": 1,
+      "floor": 2,
+      "number": 7,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 766,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 8,
+      "entrance": 1,
+      "floor": 2,
+      "number": 8,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 8,
+      "entrance": 1,
+      "floor": 2,
+      "number": 9,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 8,
+      "entrance": 1,
+      "floor": 4,
+      "number": 13,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 8,
+      "entrance": 1,
+      "floor": 4,
+      "number": 14,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1030,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 8,
+      "entrance": 1,
+      "floor": 4,
+      "number": 15,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 542,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 12,
+      "entrance": 1,
+      "floor": 0,
+      "number": 1,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 12,
+      "entrance": 1,
+      "floor": 0,
+      "number": 2,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 12,
+      "entrance": 1,
+      "floor": 0,
+      "number": 3,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 994,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 12,
+      "entrance": 1,
+      "floor": 4,
+      "number": 17,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 766,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 12,
+      "entrance": 1,
+      "floor": 4,
+      "number": 18,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 12,
+      "entrance": 1,
+      "floor": 4,
+      "number": 19,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 1000,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 12,
+      "entrance": 1,
+      "floor": 8,
+      "number": 33,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 766,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 12,
+      "entrance": 1,
+      "floor": 8,
+      "number": 34,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1030,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 12,
+      "entrance": 1,
+      "floor": 8,
+      "number": 35,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 1000,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 18,
+      "entrance": 1,
+      "floor": 0,
+      "number": 1,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 18,
+      "entrance": 1,
+      "floor": 0,
+      "number": 2,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1028,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 18,
+      "entrance": 1,
+      "floor": 0,
+      "number": 3,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 1000,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 18,
+      "entrance": 1,
+      "floor": 3,
+      "number": 9,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 18,
+      "entrance": 1,
+      "floor": 3,
+      "number": 10,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 18,
+      "entrance": 1,
+      "floor": 5,
+      "number": 13,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 18,
+      "entrance": 1,
+      "floor": 5,
+      "number": 14,
+      "roomCount": 5,
+      "area": 130.56,
+      "walkableCells": 1458,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-4",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        },
+        {
+          "i": 4,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 19,
+      "entrance": 1,
+      "floor": 0,
+      "number": 1,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 19,
+      "entrance": 1,
+      "floor": 0,
+      "number": 2,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 19,
+      "entrance": 1,
+      "floor": 0,
+      "number": 3,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 994,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 19,
+      "entrance": 1,
+      "floor": 2,
+      "number": 7,
+      "roomCount": 5,
+      "area": 130.56,
+      "walkableCells": 1464,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-4",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        },
+        {
+          "i": 4,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 19,
+      "entrance": 1,
+      "floor": 2,
+      "number": 8,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 19,
+      "entrance": 1,
+      "floor": 2,
+      "number": 9,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 19,
+      "entrance": 1,
+      "floor": 4,
+      "number": 13,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 19,
+      "entrance": 1,
+      "floor": 4,
+      "number": 14,
+      "roomCount": 5,
+      "area": 130.56,
+      "walkableCells": 1458,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-4",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        },
+        {
+          "i": 4,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 19,
+      "entrance": 1,
+      "floor": 4,
+      "number": 15,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 994,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 1,
+      "entrance": 1,
+      "floor": 0,
+      "number": 1,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 1,
+      "entrance": 1,
+      "floor": 0,
+      "number": 2,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1028,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 1,
+      "entrance": 1,
+      "floor": 0,
+      "number": 3,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 994,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 1,
+      "entrance": 1,
+      "floor": 4,
+      "number": 17,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 1,
+      "entrance": 1,
+      "floor": 4,
+      "number": 18,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 1,
+      "entrance": 1,
+      "floor": 4,
+      "number": 19,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 994,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 1,
+      "entrance": 1,
+      "floor": 8,
+      "number": 33,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 1,
+      "entrance": 1,
+      "floor": 8,
+      "number": 34,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1036,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 1,
+      "entrance": 1,
+      "floor": 8,
+      "number": 35,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 1000,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 17,
+      "entrance": 2,
+      "floor": 0,
+      "number": 12,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 17,
+      "entrance": 2,
+      "floor": 0,
+      "number": 13,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 766,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 17,
+      "entrance": 2,
+      "floor": 3,
+      "number": 18,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 17,
+      "entrance": 2,
+      "floor": 3,
+      "number": 19,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 1006,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 17,
+      "entrance": 2,
+      "floor": 5,
+      "number": 22,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1030,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 4,
+      "floor": 0,
+      "number": 46,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 4,
+      "floor": 0,
+      "number": 47,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 4,
+      "floor": 0,
+      "number": 48,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 4,
+      "floor": 2,
+      "number": 52,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 766,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 4,
+      "floor": 2,
+      "number": 53,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1030,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 4,
+      "floor": 2,
+      "number": 54,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 4,
+      "floor": 4,
+      "number": 58,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 4,
+      "floor": 4,
+      "number": 59,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 2,
+      "entrance": 4,
+      "floor": 4,
+      "number": 60,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 4,
+      "floor": 0,
+      "number": 46,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 4,
+      "floor": 0,
+      "number": 47,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 4,
+      "floor": 0,
+      "number": 48,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 4,
+      "floor": 2,
+      "number": 52,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 4,
+      "floor": 2,
+      "number": 53,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 4,
+      "floor": 2,
+      "number": 54,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 4,
+      "floor": 4,
+      "number": 58,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 4,
+      "floor": 4,
+      "number": 59,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1028,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 3,
+      "entrance": 4,
+      "floor": 4,
+      "number": 60,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 542,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 4,
+      "floor": 0,
+      "number": 46,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 4,
+      "floor": 0,
+      "number": 47,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 4,
+      "floor": 0,
+      "number": 48,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 4,
+      "floor": 2,
+      "number": 52,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 4,
+      "floor": 2,
+      "number": 53,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 4,
+      "floor": 2,
+      "number": 54,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 4,
+      "floor": 4,
+      "number": 58,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 4,
+      "floor": 4,
+      "number": 59,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 5,
+      "entrance": 4,
+      "floor": 4,
+      "number": 60,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 2,
+      "floor": 0,
+      "number": 55,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 1000,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 2,
+      "floor": 0,
+      "number": 56,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 2,
+      "floor": 0,
+      "number": 57,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 766,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 2,
+      "floor": 4,
+      "number": 79,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 994,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 2,
+      "floor": 4,
+      "number": 80,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 2,
+      "floor": 4,
+      "number": 81,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 766,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 2,
+      "floor": 8,
+      "number": 103,
+      "roomCount": 4,
+      "area": 95.39999999999999,
+      "walkableCells": 1000,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-3",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        },
+        {
+          "i": 3,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 2,
+      "floor": 8,
+      "number": 104,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 10,
+      "entrance": 2,
+      "floor": 8,
+      "number": 105,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 4,
+      "floor": 0,
+      "number": 46,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 4,
+      "floor": 0,
+      "number": 47,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1022,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 4,
+      "floor": 0,
+      "number": 48,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 4,
+      "floor": 2,
+      "number": 52,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 766,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 4,
+      "floor": 2,
+      "number": 53,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1030,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 4,
+      "floor": 2,
+      "number": 54,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 4,
+      "floor": 4,
+      "number": 58,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 4,
+      "floor": 4,
+      "number": 59,
+      "roomCount": 3,
+      "area": 89.44,
+      "walkableCells": 1028,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-2",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        },
+        {
+          "i": 2,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 6,
+      "entrance": 4,
+      "floor": 4,
+      "number": 60,
+      "roomCount": 1,
+      "area": 48.96,
+      "walkableCells": 534,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "house": 11,
+      "entrance": 2,
+      "floor": 0,
+      "number": 37,
+      "roomCount": 2,
+      "area": 67.24,
+      "walkableCells": 760,
+      "targets": [
+        {
+          "id": "wardrobe-0",
+          "reachable": true
+        },
+        {
+          "id": "wardrobe-1",
+          "reachable": true
+        },
+        {
+          "id": "fridge",
+          "reachable": true
+        },
+        {
+          "id": "bathroom",
+          "reachable": true
+        },
+        {
+          "id": "stove",
+          "reachable": true
+        },
+        {
+          "id": "bed",
+          "reachable": true
+        }
+      ],
+      "rooms": [
+        {
+          "i": 0,
+          "reachable": true
+        },
+        {
+          "i": 1,
+          "reachable": true
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "memory": []
+}
