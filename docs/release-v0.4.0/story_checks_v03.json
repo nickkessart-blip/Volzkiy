@@ -1,0 +1,98 @@
+{
+  "date": "2026-10-28",
+  "results": [
+    {
+      "name": "Complete seven-quest story with crafted relay and physical beacon",
+      "pass": true,
+      "data": {
+        "stages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "tea": null,
+        "relay": null,
+        "key": 1,
+        "beacon": 1,
+        "beaconAfter": 0,
+        "ending": true
+      }
+    },
+    {
+      "name": "Trade stock and budget persist, roundtrip cannot earn free tokens, hostility blocks trade",
+      "pass": true,
+      "data": {
+        "before": 2,
+        "after": 1,
+        "money": 478,
+        "hostileBlocked": true,
+        "stockIdentity": true
+      }
+    },
+    {
+      "name": "Malformed import cannot replace current state",
+      "pass": true,
+      "data": {
+        "rejected": true,
+        "same": true
+      }
+    },
+    {
+      "name": "Deer has real walk and gallop animation, not only root movement",
+      "pass": true,
+      "data": {
+        "bones": 46,
+        "changed": 24,
+        "keys": {
+          "idle": "idle",
+          "walk": "walk",
+          "run": "gallop"
+        },
+        "animations": [
+          "Gallop",
+          "Walk",
+          "Idle"
+        ]
+      }
+    },
+    {
+      "name": "Winter enables snow, changes terrain and hides summer grass",
+      "pass": true,
+      "data": {
+        "snow": true,
+        "rain": false,
+        "grass": false,
+        "season": "winter",
+        "foliage": 2,
+        "snowUniform": 1
+      }
+    },
+    {
+      "name": "Phone menu and inventory are visible without horizontal page overflow",
+      "pass": true,
+      "data": {
+        "overflow": false,
+        "shown": true,
+        "cards": 11,
+        "windowWidth": 376,
+        "viewport": 400
+      }
+    },
+    {
+      "name": "F5 saves while inventory is paused and does not reload the page",
+      "pass": true,
+      "data": {
+        "active": true,
+        "paused": true,
+        "kind": "inventory",
+        "money": 321
+      }
+    }
+  ],
+  "errors": [],
+  "httpRequests": 0
+}

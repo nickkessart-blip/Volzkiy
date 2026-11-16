@@ -1,0 +1,572 @@
+{
+  "setup": {
+    "homes": 15,
+    "entrances": 48,
+    "garages": 24,
+    "bays": 690,
+    "trees": 5411,
+    "assets": 27
+  },
+  "coverage": {
+    "failures": [],
+    "counts": {
+      "1": 144,
+      "2": 60,
+      "3": 60,
+      "4": 60,
+      "5": 60,
+      "6": 60,
+      "7": 60,
+      "8": 60,
+      "9": 60,
+      "10": 108,
+      "11": 72,
+      "12": 72,
+      "17": 22,
+      "18": 28,
+      "19": 30
+    },
+    "roomResults": [
+      {
+        "house": 17,
+        "unit": 1,
+        "area": 98,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 4759
+      },
+      {
+        "house": 17,
+        "unit": 11,
+        "area": 98,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 4759
+      },
+      {
+        "house": 2,
+        "unit": 1,
+        "area": 45.2,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1331
+      },
+      {
+        "house": 2,
+        "unit": 15,
+        "area": 45.2,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1331
+      },
+      {
+        "house": 3,
+        "unit": 1,
+        "area": 41.7,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1182
+      },
+      {
+        "house": 3,
+        "unit": 15,
+        "area": 41.7,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1182
+      },
+      {
+        "house": 5,
+        "unit": 1,
+        "area": 42.6,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1239
+      },
+      {
+        "house": 5,
+        "unit": 15,
+        "area": 42.6,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1239
+      },
+      {
+        "house": 10,
+        "unit": 1,
+        "area": 48.2,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1518
+      },
+      {
+        "house": 10,
+        "unit": 54,
+        "area": 48.2,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1518
+      },
+      {
+        "house": 6,
+        "unit": 1,
+        "area": 39.6,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1082
+      },
+      {
+        "house": 6,
+        "unit": 15,
+        "area": 39.6,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1082
+      },
+      {
+        "house": 11,
+        "unit": 1,
+        "area": 64.5,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 2524
+      },
+      {
+        "house": 11,
+        "unit": 36,
+        "area": 64.5,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 2524
+      },
+      {
+        "house": 9,
+        "unit": 1,
+        "area": 44.2,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1272
+      },
+      {
+        "house": 9,
+        "unit": 15,
+        "area": 44.2,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1272
+      },
+      {
+        "house": 4,
+        "unit": 1,
+        "area": 38.7,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1000
+      },
+      {
+        "house": 4,
+        "unit": 15,
+        "area": 38.7,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1000
+      },
+      {
+        "house": 7,
+        "unit": 1,
+        "area": 44,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1246
+      },
+      {
+        "house": 7,
+        "unit": 15,
+        "area": 44,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1246
+      },
+      {
+        "house": 8,
+        "unit": 1,
+        "area": 38.3,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 945
+      },
+      {
+        "house": 8,
+        "unit": 15,
+        "area": 38.3,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 945
+      },
+      {
+        "house": 12,
+        "unit": 1,
+        "area": 75.3,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 3344
+      },
+      {
+        "house": 12,
+        "unit": 36,
+        "area": 75.3,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 3344
+      },
+      {
+        "house": 18,
+        "unit": 1,
+        "area": 73,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 3060
+      },
+      {
+        "house": 18,
+        "unit": 14,
+        "area": 98,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 4759
+      },
+      {
+        "house": 19,
+        "unit": 1,
+        "area": 91.2,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 4302
+      },
+      {
+        "house": 19,
+        "unit": 15,
+        "area": 91.2,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 4302
+      },
+      {
+        "house": 1,
+        "unit": 1,
+        "area": 51.1,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1689
+      },
+      {
+        "house": 1,
+        "unit": 36,
+        "area": 51.1,
+        "goals": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "reachable": 1689
+      }
+    ]
+  },
+  "memory": [
+    {
+      "geometries": 192,
+      "textures": 117
+    },
+    {
+      "geometries": 192,
+      "textures": 117
+    }
+  ],
+  "weather": {
+    "samples": [
+      {
+        "hour": 13,
+        "day": 1,
+        "sun": 2.2440125373520443,
+        "sky": 1.7
+      },
+      {
+        "hour": 0,
+        "day": 0,
+        "sun": 0.11044175073040914,
+        "sky": 0.22
+      },
+      {
+        "hour": 6,
+        "day": 0.34329521106380606,
+        "sun": 0.11044175073040914,
+        "sky": 0.728076912374433
+      },
+      {
+        "hour": 18,
+        "day": 0.34329521106380656,
+        "sun": 0.1104417507304094,
+        "sky": 0.7280769123744337
+      }
+    ],
+    "rain": 0.9612257921682781,
+    "draw": 400,
+    "visible": true,
+    "nightColor": "111e2d"
+  },
+  "street": {
+    "calls": 54,
+    "triangles": 231848
+  },
+  "audio": {
+    "enabled": true,
+    "error": null,
+    "footsteps": [
+      "concrete",
+      "grass",
+      "wood"
+    ]
+  },
+  "network": [],
+  "errors": [],
+  "stairTraversal": {
+    "fail": [],
+    "top": 22.4,
+    "bottom": 0
+  },
+  "finalVisualErrors": [],
+  "assetLoadAfterGlbNormalization": {
+    "assets": 27,
+    "trees": 3,
+    "parts": [
+      [
+        {
+          "map": true,
+          "image": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "map": true,
+          "image": [
+            512,
+            512
+          ]
+        }
+      ],
+      [
+        {
+          "map": true,
+          "image": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "map": true,
+          "image": [
+            512,
+            512
+          ]
+        }
+      ],
+      [
+        {
+          "map": true,
+          "image": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "map": true,
+          "image": [
+            512,
+            512
+          ]
+        }
+      ]
+    ],
+    "homeSelect": 15,
+    "errors": []
+  },
+  "textOnlyLaunch": {
+    "assets": 27,
+    "trees": 3,
+    "parts": [
+      [
+        {
+          "map": true,
+          "image": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "map": true,
+          "image": [
+            512,
+            512
+          ]
+        }
+      ],
+      [
+        {
+          "map": true,
+          "image": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "map": true,
+          "image": [
+            512,
+            512
+          ]
+        }
+      ],
+      [
+        {
+          "map": true,
+          "image": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "map": true,
+          "image": [
+            512,
+            512
+          ]
+        }
+      ]
+    ],
+    "homeSelect": 15,
+    "audio": {
+      "enabled": true,
+      "error": null,
+      "embedded": true
+    },
+    "errors": []
+  }
+}

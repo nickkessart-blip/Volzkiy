@@ -1,0 +1,54 @@
+[
+  {
+    "name": "No duplication when reopening looted container",
+    "pass": true
+  },
+  {
+    "name": "Seeded loot reproduced for same seed and container",
+    "pass": true
+  },
+  {
+    "name": "Mass and stack transfer cannot create or lose items",
+    "pass": true
+  },
+  {
+    "name": "Stove requires night and pot is retained",
+    "pass": true
+  },
+  {
+    "name": "Cooking pauses at daybreak or when away, resumes without duplicate output",
+    "pass": true
+  },
+  {
+    "name": "Hunger and thirst depend on running, illness and climate",
+    "pass": true
+  },
+  {
+    "name": "Seasons rotate; winter prevents crops and berries",
+    "pass": true
+  },
+  {
+    "name": "Save roundtrip preserves inventory, consumed loot, crop and craft progress",
+    "pass": true
+  },
+  {
+    "name": "Corrupt snapshots rejected",
+    "pass": true
+  },
+  {
+    "name": "Starter supports completing first supply task",
+    "pass": true
+  },
+  {
+    "name": "Cooking preserves calories across all portions",
+    "pass": true
+  },
+  {
+    "name": "Consuming selected food removes the selected freshness batch",
+    "pass": true
+  },
+  {
+    "name": "Full inventory defers craft output without duplicating it",
+    "pass": true
+  }
+]

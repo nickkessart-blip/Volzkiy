@@ -1,0 +1,11 @@
+{
+  "ready": true,
+  "models": 59,
+  "items": 59,
+  "recipes": 15,
+  "audioEmbedded": true,
+  "save": true,
+  "context": "4:1:apartment:1",
+  "errors": [],
+  "httpRequests": 0
+}

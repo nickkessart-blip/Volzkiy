@@ -1,0 +1,32 @@
+UoA World Model (unofficial). Not affiliated with, endorsed by or maintained by the University of
+Auckland.
+
+The MIT License in LICENSE covers the source code in this repository only. It does not cover the
+data. The files under public/data/ and data/ are derived from third-party sources and remain under
+their terms:
+
+- data/raw/osm/, public/data/<school>/context.json and public/data/<school>/context/:
+  (c) OpenStreetMap contributors, under the Open Database License 1.0.
+- public/data/aut/campus.json: Auckland University of Technology's buildings, taken from
+  OpenStreetMap, (c) OpenStreetMap contributors, under the Open Database License 1.0. It holds
+  nothing of Auckland University of Technology's own material.
+- public/data/vuw/campus.json: the Kelburn, Pipitea and Te Aro Campus buildings of Te Herenga
+  Waka-Victoria University of Wellington, taken from OpenStreetMap, (c) OpenStreetMap contributors, under the Open Database
+  License 1.0. It holds nothing of Victoria University of Wellington's own material.
+- public/data/otago/campus.json: the University of Otago's buildings on its Dunedin and
+  Christchurch campuses, taken from OpenStreetMap, (c) OpenStreetMap contributors, under the Open
+  Database License 1.0. It holds nothing of the University of Otago's own material.
+- data/raw/terrain/ and public/data/<school>/terrain/: New Zealand terrain data (c) Land
+  Information New Zealand and the New Zealand Government, under CC BY 3.0 NZ.
+- What the site takes from the University of Auckland's public campus map and Calendar
+  (buildings, floors, rooms, room types, key dates) remains the University of Auckland's copyright.
+- The sizes measured for the landmarks in landmarks/ (each landmark's config/<name>.json and
+  parts/common.js) come from the Auckland Part 1 LiDAR point cloud (2024), sourced from LINZ and
+  licensed by Regional Software Holdings Limited for re-use under CC BY 4.0
+  (https://doi.org/10.5069/G9HH6H8T).
+
+public/models/walker.glb, the walker's figure, is made from "Animated Human" by Quaternius
+(https://opengameart.org/content/animated-human-low-poly), which its author dedicated to the public
+domain under CC0 1.0. It is credited here although CC0 asks for no credit.
+
+README.md, "Data sources and licences", gives each source with its terms and how it is used.

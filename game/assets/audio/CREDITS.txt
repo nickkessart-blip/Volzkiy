@@ -1,0 +1,31 @@
+RUBEZH 0.3 audio credits
+
+Car Engine Loop 96kHz, 4s — qubodup
+https://opengameart.org/content/car-engine-loop-96khz-4s
+License chosen: Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+https://creativecommons.org/licenses/by/3.0/
+Changes: converted to mono, resampled to 22050 Hz, encoded as MP3; playback rate and volume change in game.
+
+Dream 2 Ambience — TokyoGeisha, CC0
+https://opengameart.org/content/dream-2-ambience
+Changes: mono/resampling/MP3 encoding.
+
+The Free Firearm Sound Library — Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney, CC0
+https://opengameart.org/content/the-free-firearm-sound-library
+Changes: excerpts from A_34P.wav and C_27P.wav, silence trimming, mono/resampling/MP3 encoding.
+
+Zombie moans — Darsycho, CC0
+https://opengameart.org/content/zombie-moans
+Changes: short excerpt, mono/resampling/MP3 encoding.
+
+Footsteps / temporary impact and click foley — Kenney Impact Sounds, CC0
+https://kenney.nl/assets/impact-sounds
+
+Forest Ambience 1 — deadrobotmusic, Freesound 687053, CC0
+https://freesound.org/people/deadrobotmusic/sounds/687053/
+Water waves lapping — TRP, Freesound 568819, CC0
+https://freesound.org/people/TRP/sounds/568819/
+
+These are library recordings, not field recordings made in Volzhsky Utyos.
+
+0.4: impactPunch_medium_000.ogg, impactMetal_light_000.ogg — Kenney, Impact Sounds, CC0-1.0, https://kenney.nl/assets/impact-sounds ; click_001.ogg — Kenney, Interface Sounds, CC0-1.0, https://kenney.nl/assets/interface-sounds . Files unchanged from original archives downloaded 2026-10-29.
