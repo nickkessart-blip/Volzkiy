@@ -9,6 +9,16 @@
 
 ---
 
+## Где находится игровой код
+
+Этот репозиторий содержит витрину и документацию, но не полный runtime игры. Фактические проекты находятся в [Rubezh](https://github.com/nickkessart-blip/Rubezh):
+
+- [Godot migration 0.1](https://github.com/nickkessart-blip/Rubezh/tree/main/Rubezh/RUBEZH_GODOT_0.1/RUBEZH_GODOT_0.1) — основной путь переноса в Godot.
+- [Survival 0.4.0](https://github.com/nickkessart-blip/Rubezh/tree/main/Rubezh/RUBEZH_SURVIVAL_v0.4.0/rubezh) — предыдущий браузерный игровой прототип.
+- [Location 0.1.0](https://github.com/nickkessart-blip/Rubezh/tree/main/Rubezh/RUBEZH_LOCATION_v0.1.0/rubezh) — географическая основа и карта.
+
+Не редактируй параллельную копию runtime в этом репозитории: новые изменения игрового кода должны идти через Rubezh.
+
 ## О проекте
 
 **РУБЕЖ** — survival-игра от третьего лица в знакомом постсоветском посёлке, где обычные бытовые задачи постепенно превращаются в борьбу за ресурсы и безопасность. Игрок исследует улицы, квартиры, магазины, мастерские и окрестности, ищет полезные вещи, готовит еду, ремонтирует снаряжение и решает, что запитать ночью.
